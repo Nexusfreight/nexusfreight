@@ -99,7 +99,7 @@ html:not(.figma) .header { position: sticky; top: 0; }
 html:not(.figma) { scroll-padding-top: 96px; }
 .header.is-stuck { background: rgba(10, 13, 17, .94); border-bottom-color: rgba(255,255,255,.06); box-shadow: 0 10px 30px rgba(0,0,0,.28); }
 /* header sits on top of the dark hero: pull the hero up under it */
-.header + .hero { margin-top: -81px; }
+#main > .hero:first-child { margin-top: -81px; }
 .header .container { display: flex; align-items: center; justify-content: space-between; height: 80px; gap: 24px; }
 .header .logo img { width: 168px; }
 .nav { display: flex; gap: 32px; font: 500 15px/1 var(--body); }
@@ -364,7 +364,7 @@ html:not(.figma) { scroll-padding-top: 96px; }
   .utility .hide-m { display: none; }
   .nav, .header .phone { display: none; }
   .header .container { height: 64px; }
-  .header + .hero { margin-top: -65px; }
+  #main > .hero:first-child { margin-top: -65px; }
   html:not(.figma) { scroll-padding-top: 76px; }
   .header .logo img { width: 132px; }
 
@@ -840,3 +840,9 @@ html:not(.figma) .legal-toc, html:not(.figma) .toc { position: sticky; top: 104p
   .hero-copy .eyebrow .m-br { display: inline; }
   .hero-copy .eyebrow { line-height: 1.6; }
 }
+
+/* Review fixes (03.12) */
+.skip { position: absolute; left: 12px; top: -60px; z-index: 100; background: var(--orange); color: #FFFFFF; padding: 10px 14px; border-radius: 8px; font: 600 14px/1 var(--body); text-decoration: none; }
+.skip:focus { top: 12px; }
+/* small grey labels: darker grey so 11–13px text reaches 4.5:1 on white */
+.trust-item .k, .office-list .k, .spec-row .k, .stat .k, .post-meta, .legal-toc .h, .toc .h, .trk .k, .prose th, .prose figcaption { color: #6B7078; }
