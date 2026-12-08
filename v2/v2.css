@@ -389,8 +389,7 @@ html.anim .map .route { stroke-dasharray: 1; stroke-dashoffset: 1; animation: dr
   .lane-list { max-width: 640px; }
 }
 @media (max-width: 900px) {
-  .b-table .trk-c, .b-table th.trk-c, .b-table .id, .b-table th:first-child { display: none; }
-  .b-table td.lane-c, .b-table th:nth-child(2) { padding-left: 24px; }
+  .b-table .trk-c, .b-table th.trk-c { display: none; }
   .b-figs { gap: 20px; }
   .tl { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 40px; }
   .tl::before { display: none; }
@@ -433,8 +432,8 @@ html.anim .map .route { stroke-dasharray: 1; stroke-dashoffset: 1; animation: dr
   .b-table td.id { display: none; }
   .b-table td.lane-c { grid-column: 1; grid-row: 1; }
   .b-table td.st-c { grid-column: 2; grid-row: 1; text-align: right !important; }
-  .b-table td.num { grid-column: 1; grid-row: 2; font-size: 14px; }
-  .b-table td.when { grid-column: 2; grid-row: 2; text-align: right !important; font-size: 14px; }
+  .b-table td.eq { grid-column: 1; grid-row: 2; font-size: 14px; }
+  .b-table td.when { grid-column: 1 / -1; grid-row: 3; font-size: 14px; white-space: normal; }
   .lane { white-space: normal; }
   .b-foot { padding: 12px 16px; font-size: 13px; }
   .creds { margin-top: 40px; }
@@ -495,3 +494,5 @@ html.anim .map .route { stroke-dasharray: 1; stroke-dashoffset: 1; animation: dr
   .lanes-v2 .rt { stroke-width: 3.6; } .lanes-v2 .rt.on { stroke-width: 6; }
   .lanes-v2 .cd { r: 6; }
 }
+
+.st-quote .pill i { background: #FFFFFF; outline: 1.5px solid var(--mute); outline-offset: -1.5px; }
