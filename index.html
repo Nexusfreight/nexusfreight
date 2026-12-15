@@ -15,18 +15,17 @@
 <meta property="og:image" content="https://nexusfreight.com/assets/img/og-image.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0F1419">
+<meta name="theme-color" content="#0B0E11">
 <link rel="icon" href="assets/img/favicon-32.png?v=1ab4cd3b" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=4abcfe99">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
-<link rel="stylesheet" href="assets/site.css?v=464c6708">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&amp;display=swap">
+<link rel="stylesheet" href="assets/site.css?v=38f2278b">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": ["Organization", "LocalBusiness"], "@id": "https://nexusfreight.com/#org", "name": "Nexus Freight Management Inc", "url": "https://nexusfreight.com/", "logo": "https://nexusfreight.com/assets/img/logo-nexus-dark.png", "image": "https://nexusfreight.com/assets/img/og-image.jpg", "description": "Licensed freight broker in Elmhurst, Illinois. Full truckload, refrigerated, flatbed and LTL freight on vetted carriers.", "telephone": "+1-847-306-3637", "email": "sales@nexusfreight.com", "foundingDate": "2014", "address": {"@type": "PostalAddress", "streetAddress": "768 N Industrial Dr", "addressLocality": "Elmhurst", "addressRegion": "IL", "postalCode": "60126", "addressCountry": "US"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.9225, "longitude": -87.9473}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "17:00"}], "areaServed": {"@type": "Country", "name": "United States"}, "identifier": [{"@type": "PropertyValue", "propertyID": "USDOT", "value": "2550962"}, {"@type": "PropertyValue", "propertyID": "MC", "value": "MC-886623"}]}, {"@type": "WebSite", "@id": "https://nexusfreight.com/#site", "url": "https://nexusfreight.com/", "name": "Nexus Freight Management", "publisher": {"@id": "https://nexusfreight.com/#org"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How fast do I get a rate?", "acceptedAnswer": {"@type": "Answer", "text": "Usually within [30 min] on business days, and always the same business day. Send the lane, dates, equipment and weight, or call."}}, {"@type": "Question", "name": "Do you own trucks?", "acceptedAnswer": {"@type": "Answer", "text": "No. Nexus is a licensed property broker (MC-886623). We arrange your freight with authorized motor carriers that we vet and name before pickup."}}, {"@type": "Question", "name": "How do you vet carriers?", "acceptedAnswer": {"@type": "Answer", "text": "Every carrier clears the same checks before a load: live FMCSA authority, insurance verified with the insurer, identity screening through Highway, safety history, and a no-re-brokering clause on the rate confirmation. See the process →"}}, {"@type": "Question", "name": "What equipment do you cover?", "acceptedAnswer": {"@type": "Answer", "text": "Dry van truckload, refrigerated, flatbed and oversize, and LTL and partials."}}, {"@type": "Question", "name": "Where do you ship?", "acceptedAnswer": {"@type": "Answer", "text": "Most loads start in Chicagoland and run across the Midwest, with long-haul lanes across the US [confirm main lanes]."}}, {"@type": "Question", "name": "How do I track my shipment?", "acceptedAnswer": {"@type": "Answer", "text": "Your contact sends pickup confirmation and ETA updates, and calls you if anything slips. Carriers run [ELD or app] tracking from pickup."}}, {"@type": "Question", "name": "What if freight is late or damaged?", "acceptedAnswer": {"@type": "Answer", "text": "[Confirm with Nexus: how claims are filed and handled, and typical timelines.]"}}, {"@type": "Question", "name": "What do you need to quote a load?", "acceptedAnswer": {"@type": "Answer", "text": "Pickup and delivery ZIP codes, dates, equipment, commodity, pallet count or dimensions, weight, and any appointments or accessorials."}}]}]}</script>
 <script>
-  /* ?bg=a…f background variant (default d) · ?figma = html.to.figma capture: no motion, nothing sticky */
+  /* ?figma = html.to.figma capture: no motion, nothing sticky. Motion also off for prefers-reduced-motion */
   (function () {
     var q = location.search, d = document.documentElement;
-    var m = q.match(/bg=([a-f])/); d.setAttribute('data-bg', m ? m[1] : 'd');
     var still = /figma/.test(q) || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
     if (!still && 'IntersectionObserver' in window) d.classList.add('anim');
     if (/figma/.test(q)) d.classList.add('figma');
@@ -34,19 +33,18 @@
 </script>
 </head>
 <body>
-
-<!-- Utility bar: license first -->
-<!--HEADER-->
 <a class="skip" href="#main">Skip to content</a>
-<div class="utility">
-  <div class="container">
-    <div class="left"><span class="hide-m">Licensed property broker</span><span><b>MC-886623</b></span><span><b>USDOT 2550962</b></span></div>
-    <div class="right"><span class="hide-m">Mon–Fri 8am–5pm CT</span><a class="carrier-link" href="carriers.html"><span class="hide-m">Carriers: </span>Haul for Nexus →</a><a class="hide-m" href="tel:+18473063637" data-track="call">(847) 306-3637</a></div>
+
+<!-- Top strip: licence numbers, the office clock (set by the script at the end), carriers link -->
+<div class="strip">
+  <div class="wrap">
+    <div class="l"><span class="hide-m">Licensed property broker</span><b>MC-886623</b><b>USDOT 2550962</b></div>
+    <div class="r"><span class="open hide-m" id="open"><i></i><span>Mon–Fri 8am–5pm CT</span></span><a href="carriers.html"><span class="hide-m">Carriers: </span>Haul for Nexus →</a></div>
   </div>
 </div>
-<!-- Header: sticky on the live page, solid once scrolled; static for ?figma capture -->
+
 <header class="header">
-  <div class="container">
+  <div class="wrap">
     <a class="logo" href="index.html"><img width="400" height="86" src="assets/img/logo-nexus-white.png?v=3c0eeef6" alt="Nexus Freight Management"></a>
     <nav class="nav" aria-label="Main">
       <div class="nav-dd">
@@ -54,8 +52,8 @@
         <div class="dd"><div class="dd-inner">
           <a href="full-truckload.html">Full truckload<small>53′ dry van, spot or contract</small></a>
           <a href="refrigerated.html">Refrigerated<small>Frozen and chilled, set point on the rate con</small></a>
-          <a href="flatbed.html">Flatbed & over-dimensional<small>Steel, machinery, permits and escorts</small></a>
-          <a href="ltl.html">LTL & partials<small>When a full trailer is more truck than you need</small></a>
+          <a href="flatbed.html">Flatbed &amp; over-dimensional<small>Steel, machinery, permits and escorts</small></a>
+          <a href="ltl.html">LTL &amp; partials<small>When a full trailer is more truck than you need</small></a>
           <a href="warehousing.html">Warehousing<small>Storage and cross-dock in Chicagoland</small></a>
           <a class="all" href="index.html#services">All services →</a>
         </div></div>
@@ -73,7 +71,7 @@
     </div>
   </div>
   <div class="mnav" id="mnav" hidden>
-    <div class="mnav-top"><a class="logo" href="index.html"><img width="400" height="86" src="assets/img/logo-nexus-white.png?v=3c0eeef6" alt="Nexus Freight Management"></a><button class="menu-close" type="button" aria-label="Close menu"><span></span><span></span></button></div>
+    <div class="mnav-top"><a class="logo" href="index.html"><img width="400" height="86" src="assets/img/logo-nexus-dark.png?v=b1c02811" alt="Nexus Freight Management"></a><button class="menu-close" type="button" aria-label="Close menu"><span></span><span></span></button></div>
     <span class="m-h">Services</span>
     <div class="m-sub">
       <a href="full-truckload.html">Full truckload</a>
@@ -86,321 +84,338 @@
     <a href="index.html#lanes">Lanes</a>
     <a href="about.html">About</a>
     <a href="carriers.html">Carriers</a>
-    <a href="blog.html">Blog</a>
     <a href="index.html#contact">Contact</a>
     <div class="m-foot">
       <a class="m-phone" href="tel:+18473063637" data-track="call">(847) 306-3637</a>
-      <a class="btn btn-primary btn-block" href="index.html#contact" data-track="quote">Get a quote <span class="arr">→</span></a>
+      <a class="btn btn-primary btn-block" href="index.html#contact" data-track="quote">Get a quote →</a>
       <span class="m-meta">Mon–Fri 8am–5pm CT</span><span class="m-meta">MC-886623 · USDOT 2550962</span>
     </div>
   </div>
 </header>
-<main id="main">
-<!--/HEADER-->
 
-<!-- HERO: darkened video/photo + route graphics, sits under the sticky header, quote form on the right -->
+<main id="main">
+
+
+<!-- HERO: headline across the top, the quote bar, then this week's board -->
 <section class="hero">
-  <div class="hero-media" aria-hidden="true">
-    <!-- Background loop: muted, looped, behind the grain and the gradient. site.js loads it after the page (360x640 file on phones,
-         nothing on Save-Data); ?figma and reduced motion keep the poster. -->
+  <div class="stage">
+  <!-- Background loop from v1 under a dark wash (the top of the page is black, the rest stays white).
+       site.js loads it after the page (lighter file on phones, nothing on Save-Data or ?figma) -->
+  <div class="stage-media" aria-hidden="true">
     <video class="hero-bg" muted loop playsinline preload="none" poster="assets/img/hero-poster.jpg" data-src="assets/video/hero-loop.mp4" data-src-m="assets/video/hero-loop-m.mp4" data-poster-m="assets/img/hero-poster-m.jpg"></video>
-    <div class="hero-grain"></div>
-    <div class="hero-shade"></div>
-    <svg class="hero-lines" viewBox="0 0 1440 760" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
-      <path class="hl" d="M-40 690 C 300 600, 520 420, 980 380 S 1380 300, 1500 180" fill="none" stroke="#F07D00" stroke-width="1.5"/>
-      <path class="hl" style="--d:1.2s" d="M-40 740 C 360 680, 700 560, 1040 520 S 1400 470, 1500 430" fill="none" stroke="#D53B0D" stroke-width="1.5"/>
-      <path class="hl" style="--d:2.4s" d="M200 800 C 420 640, 640 600, 900 470 S 1260 220, 1500 90" fill="none" stroke="#F07D00" stroke-width="1"/>
-      <circle cx="980" cy="380" r="4" fill="#F07D00"/><circle cx="1040" cy="520" r="4" fill="#D53B0D"/><circle cx="900" cy="470" r="3" fill="#F07D00"/>
-    </svg>
+    <div class="stage-wash"></div>
   </div>
   <button class="vid-toggle" type="button" aria-pressed="false" aria-label="Pause background video"><svg class="i-pause" viewBox="0 0 12 12" fill="currentColor"><rect x="2" y="1" width="3" height="10" rx="1"/><rect x="7" y="1" width="3" height="10" rx="1"/></svg><svg class="i-play" viewBox="0 0 12 12" fill="currentColor"><path d="M3 1.5v9l7.5-4.5z"/></svg></button>
-
-  <div class="container hero-inner">
-    <div class="hero-copy rise">
-      <span class="eyebrow">Freight brokerage<span class="ey-sep"> · </span><br class="m-br">Chicagoland · Since 2014</span>
-      <h1>Your freight is on a vetted truck. <span class="accent">Your broker is on the phone.</span></h1>
-      <p class="sub">Nexus books truckload, reefer, flatbed and LTL for manufacturers and distributors across the Midwest. We name the carrier before pickup, and one person stays on your load from quote to signed POD.</p>
-      <div class="hero-points">
-        <a href="https://safer.fmcsa.dot.gov/query.asp?searchtype=ANY&amp;query_type=queryCarrierSnapshot&amp;query_param=USDOT&amp;query_string=2550962" target="_blank" rel="noopener"><b>MC-886623</b> licensed broker <span class="arr">↗</span></a>
-        <a href="https://www.google.com/maps/search/?api=1&amp;query=Nexus+Freight+Management+Inc+768+N+Industrial+Dr+Elmhurst+IL" target="_blank" rel="noopener"><b>5.0 ★</b> on Google, 44 reviews <span class="arr">↗</span></a>
+  <div class="wrap stage-inner">
+    <p class="kind"><span><b>Freight broker</b><span class="d">for shippers in Chicagoland and the Midwest</span><span class="m">for Chicagoland shippers</span></span><span class="sep">Elmhurst, IL, since 2014</span></p>
+    <div class="hero-top">
+      <h1>Your freight is on a vetted truck. Your broker is on the phone.</h1>
+      <div class="hero-side">
+        <p class="lede">You send the load. We put it on a carrier we have checked and named, and one person tracks it from pickup to the signed POD. Nexus does not own trucks: we find the right one for each load.</p>
+        <div class="proof">
+          <a href="https://safer.fmcsa.dot.gov/query.asp?searchtype=ANY&amp;query_type=queryCarrierSnapshot&amp;query_param=USDOT&amp;query_string=2550962" target="_blank" rel="noopener"><b>MC-886623</b> licensed broker, check it on FMCSA <span class="arr">↗</span></a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Nexus+Freight+Management+Inc+768+N+Industrial+Dr+Elmhurst+IL" target="_blank" rel="noopener"><b>5.0 ★</b> on Google from 44 reviews <span class="arr">↗</span></a>
+        </div>
       </div>
     </div>
 
-    <form class="quote-card rise" style="--d:.15s" action="#contact">
-      <div class="qc-head">
-        <h2>Get a rate</h2>
-        <span class="qc-note">Back within <span class="ph">[30 min]</span> on business days</span>
+    <form class="qcard quote-card" action="#contact">
+      <div class="q-modes" role="group" aria-label="What are you shipping?">
+        <button type="button" class="on" aria-pressed="true" data-eq="dryvan">Truckload</button>
+        <button type="button" aria-pressed="false" data-eq="reefer">Reefer</button>
+        <button type="button" aria-pressed="false" data-eq="flatbed">Flatbed</button>
+        <button type="button" aria-pressed="false" data-eq="ltl">LTL &amp; partials</button>
+        <a class="q-carrier" href="carriers.html">Carrier? Haul for Nexus →</a>
       </div>
-      <div class="qs-row">
+      <div class="qbar">
         <div class="field"><label>Pickup ZIP</label><div class="input">60126</div></div>
         <div class="field"><label>Delivery ZIP</label><div class="input muted">e.g. 43215</div></div>
+        <div class="field"><label>Pickup date</label><div class="input muted">MM / DD</div></div>
+        <a class="btn btn-primary" href="#contact" data-track="quote">Get my rate →</a>
       </div>
-      <div class="field"><label>Equipment</label><div class="input js-eq">Dry van 53′ <span class="caret">▾</span></div></div>
-      <a class="btn btn-primary btn-block" href="#contact" data-track="quote">Get my rate <span class="arr">→</span></a>
-      <p class="qc-foot">Prefer to talk? <a href="tel:+18473063637" data-track="call">(847) 306-3637</a></p>
     </form>
+    <p class="q-note"><span>A firm rate back within <span class="ph">[30 min]</span> on business days.</span><span>Rather talk? <a class="tel" href="tel:+18473063637" data-track="call">(847) 306-3637</a></span></p>
+  </div>
+  </div>
+  <div class="wrap">
+
+    <div class="board" aria-label="What you see on every load">
+      <div class="b-head">
+        <div><h2>What you see on every load</h2><p class="sub">Each update comes from the person who booked the load, as it happens.</p></div>
+      </div>
+      <table class="b-table">
+        <thead><tr><th>Lane</th><th class="eq">Equipment</th><th class="trk-c">Progress</th><th>Status</th><th>What you get</th></tr></thead>
+        <tbody>
+<tr class="st-quote"><td class="lane-c"><span class="lane">Chicagoland<span class="to">→</span>Columbus, OH</span></td><td class="eq">Dry van 53′</td><td class="trk-c"><div class="trk"><span class="done" style="width:0%"></span><span class="end"></span></div></td><td class="st-c"><span class="pill"><i></i>Rate sent</span></td><td class="when">A firm rate, the same day</td></tr>
+<tr class="st-booked"><td class="lane-c"><span class="lane">Chicagoland<span class="to">→</span>Minneapolis, MN</span></td><td class="eq">LTL · partial</td><td class="trk-c"><div class="trk"><span class="done" style="width:0%"></span><span class="end"></span></div></td><td class="st-c"><span class="pill"><i></i>Carrier named</span></td><td class="when">Carrier name, MC and driver contact</td></tr>
+<tr class="st-pickup"><td class="lane-c"><span class="lane">Chicagoland<span class="to">→</span>Atlanta, GA</span></td><td class="eq">Flatbed</td><td class="trk-c"><div class="trk"><span class="done" style="width:4%"></span><span class="dot" style="left:4%"></span><span class="end"></span></div></td><td class="st-c"><span class="pill"><i></i>Picked up</span></td><td class="when">Pickup confirmed</td></tr>
+<tr class="st-transit"><td class="lane-c"><span class="lane">Chicagoland<span class="to">→</span>Dallas, TX</span></td><td class="eq">Reefer</td><td class="trk-c"><div class="trk"><span class="done" style="width:45%"></span><span class="dot" style="left:45%"></span><span class="end"></span></div></td><td class="st-c"><span class="pill"><i></i>In transit</span></td><td class="when">ETA updates, a call if it slips</td></tr>
+<tr class="st-done"><td class="lane-c"><span class="lane">Chicagoland<span class="to">→</span>Detroit, MI</span></td><td class="eq">Dry van 53′</td><td class="trk-c"><div class="trk"><span class="done" style="width:100%"></span><span class="end"></span></div></td><td class="st-c"><span class="pill"><i></i>Delivered</span></td><td class="when">Signed POD and one invoice</td></tr>
+        </tbody>
+      </table>
+      <div class="b-foot"><span>Example loads, not live data. Shippers and carriers are never named.</span></div>
+    </div>
   </div>
 
-</section>
-
-<!-- TRUST STRIP -->
-<section class="trust">
-  <div class="container">
-    <div class="trust-item"><span class="k">Broker authority</span><span class="v">MC-886623</span></div>
-    <div class="trust-item"><span class="k">USDOT</span><span class="v">2550962</span></div>
-    <div class="trust-item"><span class="k">Brokering since</span><span class="v">2014</span></div>
-    <div class="trust-item"><span class="k">Inc. 5000 honoree</span><span class="v">2018 <span class="ph">[confirm]</span></span></div>
-    <div class="trust-item"><span class="k">Google reviews</span><span class="v"><span class="star">★</span> 5.0 · 44</span></div>
-    <div class="trust-item"><span class="k">Check us yourself</span><a class="v link" href="https://safer.fmcsa.dot.gov/query.asp?searchtype=ANY&amp;query_type=queryCarrierSnapshot&amp;query_param=USDOT&amp;query_string=2550962" target="_blank" rel="noopener">Verify on FMCSA <span class="arr">→</span></a></div>
-  </div>
-</section>
-
-<!-- SERVICES: whole card is the link -->
-<section class="section tint" id="services">
-  <div class="container">
-    <div class="sec-head-row reveal">
-      <div class="sec-head">
-        <span class="eyebrow">Services</span>
-        <h2>The freight you actually ship. <span class="grey">Out of Chicagoland, across the Midwest and beyond.</span></h2>
-      </div>
-      <a class="btn btn-ghost" href="#contact">Talk through a lane</a>
-    </div>
-    <div class="bento">
-      <a class="svc reveal" href="full-truckload.html">
-        <div class="svc-top"><h3>Full truckload <span class="grey">for palletized and floor-loaded freight, spot or contract.</span></h3><span class="arrow">↗</span></div>
-        <div class="svc-art"><!--EQ:eq-dryvan--><svg xmlns="http://www.w3.org/2000/svg" width="372" height="140" viewBox="0 0 372 140" role="img" aria-label="53-foot dry van trailer" fill="none" stroke="#14171C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"><rect x="10" y="22" width="250" height="77" rx="2" fill="#FFFFFF"/><line x1="60" y1="22" x2="60" y2="99" stroke-opacity=".15"/><line x1="110" y1="22" x2="110" y2="99" stroke-opacity=".15"/><line x1="160" y1="22" x2="160" y2="99" stroke-opacity=".15"/><line x1="210" y1="22" x2="210" y2="99" stroke-opacity=".15"/><path d="M214 99V111M209 112H219"/><circle cx="46" cy="113" r="11" fill="#FFFFFF"/><circle cx="46" cy="113" r="3" fill="#14171C" stroke="none"/><circle cx="72" cy="113" r="11" fill="#FFFFFF"/><circle cx="72" cy="113" r="3" fill="#14171C" stroke="none"/><rect x="304" y="18" width="5" height="44" rx="2" fill="#FFFFFF"/><path d="M266 101V38Q266 30 274 30H298L304 42H312L326 64H354Q362 64 362 72V101Z" fill="#FFFFFF"/><path class="acc acc-f" d="M314 48H318L328 64H314Z" fill="#14171C" stroke="#14171C"/><rect x="357" y="72" width="3.5" height="20" fill="#14171C" stroke="none"/><rect x="281" y="88" width="22" height="11" rx="5.5" fill="#FFFFFF"/><rect x="354" y="100" width="12" height="6" rx="1.5" fill="#FFFFFF"/><circle cx="244" cy="113" r="11" fill="#FFFFFF"/><circle cx="244" cy="113" r="3" fill="#14171C" stroke="none"/><circle cx="270" cy="113" r="11" fill="#FFFFFF"/><circle cx="270" cy="113" r="3" fill="#14171C" stroke="none"/><circle cx="340" cy="113" r="11" fill="#FFFFFF"/><circle cx="340" cy="113" r="3" fill="#14171C" stroke="none"/></svg><!--/EQ--></div>
-        <div class="svc-spec"><span class="chip">53′ dry van</span><span class="chip">Up to 45,000 lb</span><span class="chip">Drop trailer <span class="ph">[?]</span></span></div>
-      </a>
-      <a class="svc reveal" style="--d:.08s" href="refrigerated.html">
-        <div class="svc-top"><h3>Refrigerated <span class="grey">with the set point on the rate confirmation and temps on request.</span></h3><span class="arrow">↗</span></div>
-        <div class="svc-art"><!--EQ:eq-reefer--><svg xmlns="http://www.w3.org/2000/svg" width="372" height="140" viewBox="0 0 372 140" role="img" aria-label="Refrigerated trailer" fill="none" stroke="#14171C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"><rect x="10" y="22" width="250" height="77" rx="2" fill="#FFFFFF"/><path class="acc" d="M110 46v30M97 53l26 16M97 69l26-16" stroke="#14171C"/><rect x="254" y="30" width="10" height="34" rx="1.5" fill="#14171C" stroke="#14171C" class="acc acc-f"/><path d="M214 99V111M209 112H219"/><circle cx="46" cy="113" r="11" fill="#FFFFFF"/><circle cx="46" cy="113" r="3" fill="#14171C" stroke="none"/><circle cx="72" cy="113" r="11" fill="#FFFFFF"/><circle cx="72" cy="113" r="3" fill="#14171C" stroke="none"/><rect x="304" y="18" width="5" height="44" rx="2" fill="#FFFFFF"/><path d="M266 101V38Q266 30 274 30H298L304 42H312L326 64H354Q362 64 362 72V101Z" fill="#FFFFFF"/><path class="acc acc-f" d="M314 48H318L328 64H314Z" fill="#14171C" stroke="#14171C"/><rect x="357" y="72" width="3.5" height="20" fill="#14171C" stroke="none"/><rect x="281" y="88" width="22" height="11" rx="5.5" fill="#FFFFFF"/><rect x="354" y="100" width="12" height="6" rx="1.5" fill="#FFFFFF"/><circle cx="244" cy="113" r="11" fill="#FFFFFF"/><circle cx="244" cy="113" r="3" fill="#14171C" stroke="none"/><circle cx="270" cy="113" r="11" fill="#FFFFFF"/><circle cx="270" cy="113" r="3" fill="#14171C" stroke="none"/><circle cx="340" cy="113" r="11" fill="#FFFFFF"/><circle cx="340" cy="113" r="3" fill="#14171C" stroke="none"/></svg><!--/EQ--></div>
-        <div class="svc-spec"><span class="chip">53′ reefer</span><span class="chip">Frozen · chilled</span><span class="chip">Food-grade</span><span class="chip">Temp-controlled LTL</span></div>
-      </a>
-      <a class="svc reveal" href="flatbed.html">
-        <div class="svc-top"><h3>Flatbed and over-dimensional <span class="grey">for steel, machinery and building materials, permits and escorts handled.</span></h3><span class="arrow">↗</span></div>
-        <div class="svc-art"><!--EQ:eq-flatbed--><svg xmlns="http://www.w3.org/2000/svg" width="372" height="140" viewBox="0 0 372 140" role="img" aria-label="Flatbed trailer with secured load" fill="none" stroke="#14171C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"><rect x="10" y="87" width="250" height="12" fill="#FFFFFF"/><rect x="252" y="62" width="6" height="25" fill="#FFFFFF"/><rect x="30" y="55" width="70" height="32" fill="#14171C" stroke="#14171C" class="acc acc-f"/><path d="M46 55l-8 32M84 55l8 32" stroke="#FFFFFF" stroke-opacity=".55"/><rect x="116" y="41" width="56" height="46" fill="#FFFFFF"/><rect x="186" y="63" width="56" height="24" fill="#FFFFFF"/><path d="M214 99V111M209 112H219"/><circle cx="46" cy="113" r="11" fill="#FFFFFF"/><circle cx="46" cy="113" r="3" fill="#14171C" stroke="none"/><circle cx="72" cy="113" r="11" fill="#FFFFFF"/><circle cx="72" cy="113" r="3" fill="#14171C" stroke="none"/><rect x="304" y="18" width="5" height="44" rx="2" fill="#FFFFFF"/><path d="M266 101V38Q266 30 274 30H298L304 42H312L326 64H354Q362 64 362 72V101Z" fill="#FFFFFF"/><path class="acc acc-f" d="M314 48H318L328 64H314Z" fill="#14171C" stroke="#14171C"/><rect x="357" y="72" width="3.5" height="20" fill="#14171C" stroke="none"/><rect x="281" y="88" width="22" height="11" rx="5.5" fill="#FFFFFF"/><rect x="354" y="100" width="12" height="6" rx="1.5" fill="#FFFFFF"/><circle cx="244" cy="113" r="11" fill="#FFFFFF"/><circle cx="244" cy="113" r="3" fill="#14171C" stroke="none"/><circle cx="270" cy="113" r="11" fill="#FFFFFF"/><circle cx="270" cy="113" r="3" fill="#14171C" stroke="none"/><circle cx="340" cy="113" r="11" fill="#FFFFFF"/><circle cx="340" cy="113" r="3" fill="#14171C" stroke="none"/></svg><!--/EQ--></div>
-        <div class="svc-spec"><span class="chip">Flatbed</span><span class="chip">Step deck</span><span class="chip">RGN · OD permits</span></div>
-      </a>
-      <a class="svc reveal" style="--d:.08s" href="ltl.html">
-        <div class="svc-top"><h3>LTL and partials <span class="grey">when a full trailer is more truck than the order needs.</span></h3><span class="arrow">↗</span></div>
-        <div class="svc-art"><!--EQ:eq-ltl--><svg xmlns="http://www.w3.org/2000/svg" width="372" height="140" viewBox="0 0 372 140" role="img" aria-label="Trailer with a partial load of pallets" fill="none" stroke="#14171C" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"><rect x="10" y="22" width="250" height="77" rx="2" fill="#FFFFFF"/><rect x="24" y="59" width="34" height="34" fill="#14171C" stroke="#14171C" class="acc acc-f"/><rect x="64" y="59" width="34" height="34" fill="#FFFFFF"/><rect x="24" y="31" width="34" height="26" fill="#FFFFFF"/><rect x="104" y="67" width="34" height="26" fill="#14171C" stroke="#14171C" class="acc acc-f"/><path d="M150 93h96" stroke-dasharray="6 6" stroke-opacity=".35"/><path d="M214 99V111M209 112H219"/><circle cx="46" cy="113" r="11" fill="#FFFFFF"/><circle cx="46" cy="113" r="3" fill="#14171C" stroke="none"/><circle cx="72" cy="113" r="11" fill="#FFFFFF"/><circle cx="72" cy="113" r="3" fill="#14171C" stroke="none"/><rect x="304" y="18" width="5" height="44" rx="2" fill="#FFFFFF"/><path d="M266 101V38Q266 30 274 30H298L304 42H312L326 64H354Q362 64 362 72V101Z" fill="#FFFFFF"/><path class="acc acc-f" d="M314 48H318L328 64H314Z" fill="#14171C" stroke="#14171C"/><rect x="357" y="72" width="3.5" height="20" fill="#14171C" stroke="none"/><rect x="281" y="88" width="22" height="11" rx="5.5" fill="#FFFFFF"/><rect x="354" y="100" width="12" height="6" rx="1.5" fill="#FFFFFF"/><circle cx="244" cy="113" r="11" fill="#FFFFFF"/><circle cx="244" cy="113" r="3" fill="#14171C" stroke="none"/><circle cx="270" cy="113" r="11" fill="#FFFFFF"/><circle cx="270" cy="113" r="3" fill="#14171C" stroke="none"/><circle cx="340" cy="113" r="11" fill="#FFFFFF"/><circle cx="340" cy="113" r="3" fill="#14171C" stroke="none"/></svg><!--/EQ--></div>
-        <div class="svc-spec"><span class="chip">Volume LTL</span><span class="chip">Partial truckload</span><span class="chip">Liftgate on request</span></div>
-      </a>
-      <a class="svc svc-wide reveal" href="warehousing.html">
-        <div class="svc-wide-text"><span class="eyebrow">Warehousing <span class="ph">[confirm with Nexus]</span></span><h3>Storage and cross-dock in Chicagoland <span class="grey">when freight has to wait between the plant and the customer.</span></h3></div>
-        <div class="svc-spec"><span class="chip">Short-term storage</span><span class="chip">Cross-dock</span><span class="chip">Pick and pack <span class="ph">[?]</span></span></div>
-        <span class="arrow">↗</span>
-      </a>
-    </div>
-    <div class="ship-for reveal">
-      <div class="sf-col"><span class="eyebrow">Who we ship for</span><div class="sf-chips"><span>Manufacturers</span><span>Retail</span><span>E-commerce</span><span>Distributors</span></div></div>
-      <div class="sf-col"><span class="eyebrow">Capacity that flexes</span><p>More trucks in your peak season, fewer in the slow months. You pay for the freight you move, not for a shipping department.</p></div>
-    </div>
-    <div class="cta-line reveal"><a class="btn btn-primary" href="index.html#contact" data-track="quote">Get a quote <span class="arr">→</span></a><span>Not sure which equipment? Call <a class="tel" href="tel:+18473063637" data-track="call">(847) 306-3637</a></span></div>
-  </div>
-</section>
-
-<!-- CARRIER VETTING + STEPS (dark) -->
-<section class="section night" id="vetting">
-  <div class="container">
-    <div class="vet">
-      <div class="vet-intro reveal">
-        <div class="sec-head" style="margin-bottom:0">
-          <span class="eyebrow">Carrier vetting</span>
-          <h2>Every load on a carrier we can name. <span class="accent">Nobody re&#8209;brokers your freight.</span></h2>
-        </div>
-        <p class="lede">Double brokering and cargo theft land on the shipper first. <b>Before a truck touches your freight, the carrier clears the same checks, every time.</b></p>
-        <figure class="photo"><img loading="lazy" decoding="async" width="480" height="360" src="assets/img/ph-dock.svg?v=305753bd" alt="Placeholder: a carrier backing into a shipper's dock door"></figure>
-      </div>
-      <div class="vet-list">
-        <div class="vet-row reveal"><div class="vet-metric"><span class="n"><span class="ph">[12+ mo]</span></span><span class="u">Active authority, minimum</span></div><div class="vet-body"><h3>Live authority check</h3><p>Operating authority confirmed in FMCSA on the day of booking, with a minimum time in business.</p></div></div>
-        <div class="vet-row reveal"><div class="vet-metric"><span class="n"><span class="ph">[$1M / $100K]</span></span><span class="u">Auto liability / cargo</span></div><div class="vet-body"><h3>Insurance verified with the insurer</h3><p>Certificates confirmed at the source, with Nexus listed as certificate holder, not just a PDF in a folder.</p></div></div>
-        <div class="vet-row reveal"><div class="vet-metric"><span class="n">Highway</span><span class="u">Identity &amp; fraud screening</span></div><div class="vet-body"><h3>Identity before booking</h3><p>Every carrier onboards through Highway, which checks who they are, their contact details and their equipment.</p></div></div>
-        <div class="vet-row reveal"><div class="vet-metric"><span class="n">CSA</span><span class="u">Safety record reviewed</span></div><div class="vet-body"><h3>Safety history</h3><p>Satisfactory or unrated carriers only, with out-of-service and crash history reviewed before the first load.</p></div></div>
-        <div class="vet-row reveal"><div class="vet-metric"><span class="n">1 truck</span><span class="u">Named on the rate con</span></div><div class="vet-body"><h3>No re-brokering, in writing</h3><p>Every rate confirmation forbids re-brokering. The truck that backs into your dock is the one we told you about.</p></div></div>
-        <div class="vet-row reveal"><div class="vet-metric"><span class="n"><span class="ph">[ELD]</span></span><span class="u">Tracking from pickup</span></div><div class="vet-body"><h3>Tracked to the dock</h3><p>ELD or app tracking from pickup, plus check calls on the loads that can't be late.</p></div></div>
-      </div>
-    </div>
-
-    <!-- Steps: big numerals cut at the baseline; one lit at a time (auto-cycles, hover takes over) -->
-    <div class="steps">
-      <div class="sec-head reveal" style="margin-bottom:56px">
-        <span class="eyebrow">From quote to POD</span>
-        <h2>Four steps, one person on it.</h2>
-      </div>
-      <div class="steps-row">
-        <div class="step is-on reveal"><div class="num-wrap"><span class="num">01</span></div><h3>Quote</h3><p>Send the lane, equipment and dates. You get a firm rate, not a range.</p><span class="tag">Same business day</span></div>
-        <div class="step reveal" style="--d:.08s"><div class="num-wrap"><span class="num">02</span></div><h3>Carrier named</h3><p>We book a vetted carrier and send you the name, MC number and driver contact.</p><span class="tag">Before pickup</span></div>
-        <div class="step reveal" style="--d:.16s"><div class="num-wrap"><span class="num">03</span></div><h3>Tracked in transit</h3><p>Pickup confirmed, ETA updates on the road, and a call if anything slips.</p><span class="tag">Until delivery</span></div>
-        <div class="step reveal" style="--d:.24s"><div class="num-wrap"><span class="num">04</span></div><h3>POD and invoice</h3><p>Signed POD in your inbox, one clean invoice, and the same contact next time.</p><span class="tag">Within 24 hours <span class="ph">[?]</span></span></div>
-      </div>
-      <div class="cta-line reveal"><a class="btn btn-primary" href="index.html#contact" data-track="quote">Start with a quote <span class="arr">→</span></a><span>or call <a class="tel" href="tel:+18473063637" data-track="call">(847) 306-3637</a></span></div>
+  <div class="creds">
+    <div class="wrap">
+      <div class="c"><span class="k">Broker authority</span><span class="v">MC-886623</span></div>
+      <div class="c"><span class="k">USDOT</span><span class="v">2550962</span></div>
+      <div class="c"><span class="k">Brokering since</span><span class="v">2014</span></div>
+      <div class="c"><span class="k">Inc. 5000 honoree</span><span class="v">2018 <span class="ph">[confirm]</span></span></div>
+      <div class="c"><span class="k">Check us yourself</span><a class="v" href="https://safer.fmcsa.dot.gov/query.asp?searchtype=ANY&amp;query_type=queryCarrierSnapshot&amp;query_param=USDOT&amp;query_string=2550962" target="_blank" rel="noopener">FMCSA record ↗</a></div>
     </div>
   </div>
 </section>
 
-<!-- LANES: full-width map only -->
-<section class="section lanes-sec" id="lanes">
-  <div class="container">
-    <div class="lanes-wrap">
-    <div class="sec-head reveal">
-      <span class="eyebrow">Lanes</span>
-      <h2>Out of Chicagoland, across the country. <span class="grey">The lanes we run every week.</span></h2>
+<!-- SERVICES: a ruled list, the truck drawings turn orange on hover -->
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="head">
+      <h2>The freight you actually ship</h2>
+      <p>Out of Chicagoland, across the Midwest and beyond. Not sure which trailer the load needs? Call <a class="tel" href="tel:+18473063637" data-track="call">(847) 306-3637</a> and talk it through.</p>
+    </div>
+    <div class="svc-list">
+<a class="svc" href="full-truckload.html"><div><h3>Full truckload</h3><div class="chips"><span>53′ dry van</span><span>Up to 45,000 lb</span><span>Drop trailer <span class="ph">[?]</span></span></div></div><p class="what">Palletized and floor-loaded freight, spot or contract.</p><div class="art"><svg class="truck t-dryvan" viewBox="0 0 240 84" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path class="road" d="M0 70.5 H240"/><g class="rig"><path class="ln" pathLength="1" d="M8 58 V16 H160 V58"/><path class="ln" pathLength="1" d="M8 58 H232"/><path class="ln" pathLength="1" d="M166 58 V28 Q166 25 169 25 H196 L210 42 H226 Q230 42 230 46 V58 H166"/><path class="ln" pathLength="1" d="M186 30 H195 L204 41 H186 Z"/><path class="ln" pathLength="1" d="M171 25 V14"/><circle class="fl" cx="28" cy="64" r="5.5"/><circle class="fl" cx="44" cy="64" r="5.5"/><circle class="fl" cx="176" cy="64" r="5.5"/><circle class="fl" cx="190" cy="64" r="5.5"/><circle class="fl" cx="220" cy="64" r="5.5"/></g></svg></div><span class="arrow" aria-hidden="true">→</span></a>
+<a class="svc" href="refrigerated.html"><div><h3>Refrigerated</h3><div class="chips"><span>53′ reefer</span><span>Frozen · chilled</span><span>Food-grade</span><span>Temp-controlled LTL</span></div></div><p class="what">Frozen and chilled, with the set point on the rate confirmation and temps on request.</p><div class="art"><svg class="truck t-reefer" viewBox="0 0 240 84" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path class="road" d="M0 70.5 H240"/><g class="rig"><path class="ln" pathLength="1" d="M8 58 V16 H160 V58"/><rect class="fl acc-f" x="155" y="20" width="9" height="22" rx="1.5"/><path class="ln" pathLength="1" d="M8 58 H232"/><path class="ln" pathLength="1" d="M166 58 V28 Q166 25 169 25 H196 L210 42 H226 Q230 42 230 46 V58 H166"/><path class="ln" pathLength="1" d="M186 30 H195 L204 41 H186 Z"/><path class="ln" pathLength="1" d="M171 25 V14"/><circle class="fl" cx="28" cy="64" r="5.5"/><circle class="fl" cx="44" cy="64" r="5.5"/><circle class="fl" cx="176" cy="64" r="5.5"/><circle class="fl" cx="190" cy="64" r="5.5"/><circle class="fl" cx="220" cy="64" r="5.5"/></g></svg></div><span class="arrow" aria-hidden="true">→</span></a>
+<a class="svc" href="flatbed.html"><div><h3>Flatbed and over-dimensional</h3><div class="chips"><span>Flatbed</span><span>Step deck</span><span>RGN · OD permits</span></div></div><p class="what">Steel, machinery and building materials, with permits and escorts handled.</p><div class="art"><svg class="truck t-flatbed" viewBox="0 0 240 84" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path class="road" d="M0 70.5 H240"/><g class="rig"><path class="ln" pathLength="1" d="M8 52 H160 V58"/><rect class="fl acc-f" x="18" y="30" width="54" height="22" rx="1.5"/><rect class="fl" x="82" y="38" width="34" height="14" rx="1.5"/><path class="ln" pathLength="1" d="M45 30 V52 M99 38 V52"/><path class="ln" pathLength="1" d="M8 58 H232"/><path class="ln" pathLength="1" d="M166 58 V28 Q166 25 169 25 H196 L210 42 H226 Q230 42 230 46 V58 H166"/><path class="ln" pathLength="1" d="M186 30 H195 L204 41 H186 Z"/><path class="ln" pathLength="1" d="M171 25 V14"/><circle class="fl" cx="28" cy="64" r="5.5"/><circle class="fl" cx="44" cy="64" r="5.5"/><circle class="fl" cx="176" cy="64" r="5.5"/><circle class="fl" cx="190" cy="64" r="5.5"/><circle class="fl" cx="220" cy="64" r="5.5"/></g></svg></div><span class="arrow" aria-hidden="true">→</span></a>
+<a class="svc" href="ltl.html"><div><h3>LTL and partials</h3><div class="chips"><span>Volume LTL</span><span>Partial truckload</span><span>Liftgate on request</span></div></div><p class="what">When a full trailer is more truck than the order needs.</p><div class="art"><svg class="truck t-ltl" viewBox="0 0 240 84" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path class="road" d="M0 70.5 H240"/><g class="rig"><path class="ln" pathLength="1" d="M8 58 V16 H160 V58"/><rect class="fl acc-f" x="14" y="36" width="22" height="22" rx="1"/><rect class="fl" x="39" y="42" width="22" height="16" rx="1"/><rect class="fl acc-f" x="64" y="46" width="18" height="12" rx="1"/><path class="ln" pathLength="1" d="M8 58 H232"/><path class="ln" pathLength="1" d="M166 58 V28 Q166 25 169 25 H196 L210 42 H226 Q230 42 230 46 V58 H166"/><path class="ln" pathLength="1" d="M186 30 H195 L204 41 H186 Z"/><path class="ln" pathLength="1" d="M171 25 V14"/><circle class="fl" cx="28" cy="64" r="5.5"/><circle class="fl" cx="44" cy="64" r="5.5"/><circle class="fl" cx="176" cy="64" r="5.5"/><circle class="fl" cx="190" cy="64" r="5.5"/><circle class="fl" cx="220" cy="64" r="5.5"/></g></svg></div><span class="arrow" aria-hidden="true">→</span></a>
+<a class="svc" href="warehousing.html"><div><h3>Warehousing <span class="ph">[confirm]</span></h3><div class="chips"><span>Short-term storage</span><span>Cross-dock</span><span>Pick and pack <span class="ph">[?]</span></span></div></div><p class="what">Storage and cross-dock in Chicagoland when freight has to wait between the plant and the customer.</p><div class="art wh"></div><span class="arrow" aria-hidden="true">→</span></a>
+</div>
+    <div class="ship-for">
+      <div><h3>Who we ship for</h3><p>Manufacturers, distributors, retail and e-commerce brands that ship out of the Chicago area.</p></div>
+      <div><h3>Capacity that flexes</h3><p>More trucks in your peak season, fewer in the slow months. You pay for the freight you move, not for a shipping department.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- VETTING: the rate confirmation is the picture -->
+<section class="sec panel" id="vetting">
+  <div class="wrap vet">
+    <div class="ratecon" aria-label="Example rate confirmation">
+      <div class="rc-top"><img width="400" height="86" loading="lazy" src="assets/img/logo-nexus-dark.png?v=b1c02811" alt="Nexus Freight Management"><div class="t"><b>Rate confirmation</b><span>Load NX-24117 · example</span></div></div>
+      <div class="rc-grid">
+        <div><span class="k">Carrier</span><span class="v"><span class="ph">[Carrier name] LLC</span></span></div>
+        <div><span class="k">Carrier MC</span><span class="v"><span class="ph">MC-[######]</span></span></div>
+        <div><span class="k">Driver</span><span class="v"><span class="ph">[Name]</span>, cell on file</span></div>
+        <div><span class="k">Truck / trailer</span><span class="v"><span class="ph">#[214] / #[5311]</span></span></div>
+        <div><span class="k">Pickup</span><span class="v">Elmhurst, IL<br>Mon 7:00 AM</span></div>
+        <div><span class="k">Delivery</span><span class="v">Columbus, OH<br>Tue 2:30 PM</span></div>
+      </div>
+      <div class="rc-clause"><b>Clause 7, no re-brokering</b>The carrier named above hauls this load. Re-brokering, co-brokering or assigning it to another carrier is prohibited.</div>
+      <div class="rc-sign"><span>Insurance verified with the insurer</span><span class="rc-stamp">Vetted ✓</span></div>
+    </div>
+    <div class="vet-copy">
+      <h2>Every load on a carrier we can name</h2>
+      <p class="lede">Double brokering and cargo theft land on the shipper first. Before a truck touches your freight, the carrier clears the same checks, every time, and its name is on your rate confirmation.</p>
+      <div class="checks">
+<div class="check"><span class="tick" aria-hidden="true">✓</span><div><h3>Live authority check</h3><p>Operating authority confirmed in FMCSA on the day of booking.</p></div><div class="m"><b><span class="ph">[12+ mo]</span></b>active authority, minimum</div></div>
+<div class="check"><span class="tick" aria-hidden="true">✓</span><div><h3>Insurance verified with the insurer</h3><p>Certificates confirmed at the source, with Nexus listed as certificate holder.</p></div><div class="m"><b><span class="ph">[$1M / $100K]</span></b>auto / cargo</div></div>
+<div class="check"><span class="tick" aria-hidden="true">✓</span><div><h3>Identity before booking</h3><p>Every carrier onboards through Highway, which checks who they are, their contacts and equipment.</p></div><div class="m"><b>Highway</b>identity screening</div></div>
+<div class="check"><span class="tick" aria-hidden="true">✓</span><div><h3>Safety history</h3><p>Satisfactory or unrated carriers only, out-of-service and crash history reviewed.</p></div><div class="m"><b>CSA</b>record reviewed</div></div>
+<div class="check"><span class="tick" aria-hidden="true">✓</span><div><h3>No re-brokering, in writing</h3><p>Every rate confirmation forbids it. The truck at your dock is the one we named.</p></div><div class="m"><b>1 truck</b>named on the rate con</div></div>
+<div class="check"><span class="tick" aria-hidden="true">✓</span><div><h3>Tracked to the dock</h3><p>ELD or app tracking from pickup, plus check calls on the loads that can't be late.</p></div><div class="m"><b><span class="ph">[ELD]</span></b>from pickup</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE TO POD: written as the updates the shipper actually gets -->
+<section class="sec" id="process">
+  <div class="wrap">
+    <div class="head">
+      <h2>Four updates, one person on it</h2>
+      <p>What a load looks like from your side. The person who quotes it is the person who calls you when it delivers.</p>
+    </div>
+    <div class="tl">
+      <div class="tl-i"><span class="time">Mon 9:12 AM</span><h3>Rate sent</h3><p>Send the lane, equipment and dates. You get a firm rate, not a range, the same business day.</p></div>
+      <div class="tl-i"><span class="time">Mon 11:40 AM</span><h3>Carrier named</h3><p>We book a vetted carrier and send you its name, MC number and the driver's contact.</p></div>
+      <div class="tl-i"><span class="time">Tue 7:05 AM</span><h3>Picked up</h3><p>Pickup confirmed, ETA updates on the road, and a call if anything slips.</p></div>
+      <div class="tl-i"><span class="time">Tue 2:31 PM</span><h3>Delivered, POD sent</h3><p>Signed POD in your inbox, one clean invoice, and the same contact next time.</p></div>
+    </div>
+    <p class="tl-note">Times are an example of a Chicago to Columbus dry van load.</p>
+    <div class="callout"><a class="btn btn-primary" href="#contact" data-track="quote">Start with a quote →</a><span>or call <a class="tel" href="tel:+18473063637" data-track="call">(847) 306-3637</a></span></div>
+  </div>
+</section>
+
+<!-- LANES: light map and the regular lanes -->
+<section class="sec panel" id="lanes">
+  <div class="wrap">
+    <div class="head">
+      <h2>Out of Chicagoland, across the country</h2>
       <p>Regional runs across the Midwest and long-haul lanes to both coasts and the Mexican border, all booked and tracked from Elmhurst.</p>
-      <div class="cta-line" style="margin-top:12px"><a class="btn btn-primary" href="index.html#contact" data-track="quote">Quote your lane <span class="arr">→</span></a><span>or call <a class="tel" href="tel:+18473063637" data-track="call">(847) 306-3637</a></span></div>
     </div>
-    <div class="map-card reveal">
-<!--LANEMAP-->
-<img loading="lazy" decoding="async" width="935" height="600" class="us-base" src="assets/img/us-states.svg?v=4e8a4a4c" alt="Map of the United States with freight lanes from Elmhurst, Illinois">
-<svg class="lanes-overlay" viewBox="20 0 935 600" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-<path class="route" style="--d:0.00s" pathLength="1" d="M633.0,226.1 Q575.7,210.0 541.8,161.0" fill="none" stroke="#F07D00" stroke-width="1.6" stroke-linecap="round" stroke-opacity=".9"/>
-<path class="route" style="--d:0.06s" pathLength="1" d="M633.0,226.1 Q627.5,213.4 631.3,200.1" fill="none" stroke="#F07D00" stroke-width="1.6" stroke-linecap="round" stroke-opacity=".9"/>
-<path class="route" style="--d:0.12s" pathLength="1" d="M633.0,226.1 Q676.4,231.1 713.1,207.3" fill="none" stroke="#F07D00" stroke-width="1.6" stroke-linecap="round" stroke-opacity=".9"/>
-<path class="route" style="--d:0.18s" pathLength="1" d="M633.0,226.1 Q686.3,243.4 738.4,222.8" fill="none" stroke="#F07D00" stroke-width="1.6" stroke-linecap="round" stroke-opacity=".9"/>
-<path class="route" style="--d:0.24s" pathLength="1" d="M633.0,226.1 Q670.9,259.4 721.4,260.9" fill="none" stroke="#F07D00" stroke-width="1.6" stroke-linecap="round" stroke-opacity=".9"/>
-<path class="route" style="--d:0.30s" pathLength="1" d="M633.0,226.1 Q642.1,255.1 667.7,271.7" fill="none" stroke="#F07D00" stroke-width="1.6" stroke-linecap="round" stroke-opacity=".9"/>
-<path class="route" style="--d:0.36s" pathLength="1" d="M633.0,226.1 Q630.3,270.8 599.8,303.5" fill="none" stroke="#F07D00" stroke-width="1.6" stroke-linecap="round" stroke-opacity=".9"/>
-<path class="route" style="--d:0.42s" pathLength="1" d="M633.0,226.1 Q590.4,280.7 522.8,295.7" fill="none" stroke="#F07D00" stroke-width="1.6" stroke-linecap="round" stroke-opacity=".9"/>
-<path class="route" style="--d:0.48s" pathLength="1" d="M633.0,226.1 Q569.7,260.4 499.0,246.4" fill="none" stroke="#F07D00" stroke-width="1.6" stroke-linecap="round" stroke-opacity=".9"/>
-<path class="route" style="--d:0.54s" pathLength="1" d="M633.0,226.1 Q496.6,302.2 342.9,273.9" fill="none" stroke="#F07D00" stroke-width="1.6" stroke-linecap="round" stroke-opacity=".9"/>
-<path class="route" style="--d:0.60s" pathLength="1" d="M633.0,226.1 Q596.5,360.3 482.9,440.5" fill="none" stroke="#F07D00" stroke-width="1.6" stroke-linecap="round" stroke-opacity=".9"/>
-<path class="route" style="--d:0.66s" pathLength="1" d="M633.0,226.1 Q590.0,429.6 427.1,558.9" fill="none" stroke="#F07D00" stroke-width="1.6" stroke-linecap="round" stroke-opacity=".9"/>
-<path class="route" style="--d:0.72s" pathLength="1" d="M633.0,226.1 Q648.4,309.1 607.4,382.9" fill="none" stroke="#F07D00" stroke-width="1.6" stroke-linecap="round" stroke-opacity=".9"/>
-<path class="route" style="--d:0.78s" pathLength="1" d="M633.0,226.1 Q625.8,296.4 665.1,355.1" fill="none" stroke="#F07D00" stroke-width="1.6" stroke-linecap="round" stroke-opacity=".9"/>
-<path class="route" style="--d:0.84s" pathLength="1" d="M633.0,226.1 Q641.7,330.3 714.9,405.1" fill="none" stroke="#F07D00" stroke-width="1.6" stroke-linecap="round" stroke-opacity=".9"/>
-<path class="route" style="--d:0.90s" pathLength="1" d="M633.0,226.1 Q679.7,319.8 775.4,362.3" fill="none" stroke="#F07D00" stroke-width="1.6" stroke-linecap="round" stroke-opacity=".9"/>
-<path class="route" style="--d:0.96s" pathLength="1" d="M633.0,226.1 Q751.8,263.1 866.9,215.8" fill="none" stroke="#F07D00" stroke-width="1.6" stroke-linecap="round" stroke-opacity=".9"/>
-<path class="route" style="--d:1.02s" pathLength="1" d="M633.0,226.1 Q384.6,392.9 86.9,363.2" fill="none" stroke="#F07D00" stroke-width="1.6" stroke-linecap="round" stroke-opacity=".9"/>
-<circle class="city" style="--d:0.50s" cx="541.8" cy="161.0" r="3.2" fill="#E8EAED"/>
-<text class="city" style="--d:0.50s" x="534.8" y="164.5" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing=".5" fill="#AEB6BF" text-anchor="end">MINNEAPOLIS</text>
-<circle class="city" style="--d:0.56s" cx="631.3" cy="200.1" r="3.2" fill="#E8EAED"/>
-<text class="city" style="--d:0.56s" x="638.3" y="203.6" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing=".5" fill="#AEB6BF" text-anchor="start">MILWAUKEE</text>
-<circle class="city" style="--d:0.62s" cx="713.1" cy="207.3" r="3.2" fill="#E8EAED"/>
-<text class="city" style="--d:0.62s" x="720.1" y="210.8" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing=".5" fill="#AEB6BF" text-anchor="start">DETROIT</text>
-<circle class="city" style="--d:0.68s" cx="738.4" cy="222.8" r="3.2" fill="#E8EAED"/>
-<text class="city" style="--d:0.68s" x="745.4" y="226.3" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing=".5" fill="#AEB6BF" text-anchor="start">CLEVELAND</text>
-<circle class="city" style="--d:0.74s" cx="721.4" cy="260.9" r="3.2" fill="#E8EAED"/>
-<text class="city" style="--d:0.74s" x="728.4" y="264.4" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing=".5" fill="#AEB6BF" text-anchor="start">COLUMBUS</text>
-<circle class="city" style="--d:0.80s" cx="667.7" cy="271.7" r="3.2" fill="#E8EAED"/>
-<text class="city" style="--d:0.80s" x="667.7" y="285.7" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing=".5" fill="#AEB6BF" text-anchor="middle">INDIANAPOLIS</text>
-<circle class="city" style="--d:0.86s" cx="599.8" cy="303.5" r="3.2" fill="#E8EAED"/>
-<text class="city" style="--d:0.86s" x="592.8" y="307.0" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing=".5" fill="#AEB6BF" text-anchor="end">ST. LOUIS</text>
-<circle class="city" style="--d:0.92s" cx="522.8" cy="295.7" r="3.2" fill="#E8EAED"/>
-<text class="city" style="--d:0.92s" x="515.8" y="299.2" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing=".5" fill="#AEB6BF" text-anchor="end">KANSAS CITY</text>
-<circle class="city" style="--d:0.98s" cx="499.0" cy="246.4" r="3.2" fill="#E8EAED"/>
-<text class="city" style="--d:0.98s" x="492.0" y="249.9" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing=".5" fill="#AEB6BF" text-anchor="end">OMAHA</text>
-<circle class="city" style="--d:1.04s" cx="342.9" cy="273.9" r="3.2" fill="#E8EAED"/>
-<text class="city" style="--d:1.04s" x="335.9" y="277.4" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing=".5" fill="#AEB6BF" text-anchor="end">DENVER</text>
-<circle class="city" style="--d:1.10s" cx="482.9" cy="440.5" r="3.2" fill="#E8EAED"/>
-<text class="city" style="--d:1.10s" x="475.9" y="444.0" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing=".5" fill="#AEB6BF" text-anchor="end">DALLAS</text>
-<circle class="city" style="--d:1.16s" cx="427.1" cy="558.9" r="3.2" fill="#E8EAED"/>
-<text class="city" style="--d:1.16s" x="420.1" y="562.4" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing=".5" fill="#AEB6BF" text-anchor="end">LAREDO</text>
-<circle class="city" style="--d:1.22s" cx="607.4" cy="382.9" r="3.2" fill="#E8EAED"/>
-<text class="city" style="--d:1.22s" x="600.4" y="386.4" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing=".5" fill="#AEB6BF" text-anchor="end">MEMPHIS</text>
-<circle class="city" style="--d:1.28s" cx="665.1" cy="355.1" r="3.2" fill="#E8EAED"/>
-<text class="city" style="--d:1.28s" x="672.1" y="358.6" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing=".5" fill="#AEB6BF" text-anchor="start">NASHVILLE</text>
-<circle class="city" style="--d:1.34s" cx="714.9" cy="405.1" r="3.2" fill="#E8EAED"/>
-<text class="city" style="--d:1.34s" x="721.9" y="408.6" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing=".5" fill="#AEB6BF" text-anchor="start">ATLANTA</text>
-<circle class="city" style="--d:1.40s" cx="775.4" cy="362.3" r="3.2" fill="#E8EAED"/>
-<text class="city" style="--d:1.40s" x="782.4" y="365.8" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing=".5" fill="#AEB6BF" text-anchor="start">CHARLOTTE</text>
-<circle class="city" style="--d:1.46s" cx="866.9" cy="215.8" r="3.2" fill="#E8EAED"/>
-<text class="city" style="--d:1.46s" x="873.9" y="219.3" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing=".5" fill="#AEB6BF" text-anchor="start">NEWARK</text>
-<circle class="city" style="--d:1.52s" cx="86.9" cy="363.2" r="3.2" fill="#E8EAED"/>
-<text class="city" style="--d:1.52s" x="93.9" y="366.7" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing=".5" fill="#AEB6BF" text-anchor="start">LOS ANGELES</text>
-<circle class="hub-pulse" cx="633.0" cy="226.1" r="13" fill="#D53B0D" fill-opacity=".3"/>
-<circle cx="633.0" cy="226.1" r="5.5" fill="#F07D00" stroke="#0F1419" stroke-width="1.5"/>
-<text x="623.0" y="215.1" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing=".6" fill="#FFFFFF" text-anchor="end">ELMHURST, IL</text>
-<text x="941" y="588" font-family="Inter, Arial, sans-serif" font-size="8.5" fill="#5E6874" text-anchor="end">Lanes shown are placeholders until Nexus confirms its regular lanes</text>
+    <div class="lanes">
+      <div class="map">
+        <img loading="lazy" width="935" height="600" src="assets/img/us-states-light.svg?v=2bd39b74" alt="Map of the United States with freight lanes from Elmhurst, Illinois">
+<svg class="lanes-v2" viewBox="20 0 935 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Freight lanes from Elmhurst, Illinois along the interstates" font-family="Archivo, Arial, sans-serif">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path class="rt" data-l="Milwaukee" d="M633.0,226.1 C633.1,224.3 633.9,219.8 633.6,215.5 C633.3,211.1 631.7,202.6 631.3,200.1"/>
+<path class="rt" data-l="Minneapolis" d="M633.0,226.1 C633.1,224.3 633.9,219.8 633.6,215.5 C633.3,211.1 635.8,202.4 631.3,200.1 C626.8,197.7 616.9,207.4 606.7,201.3 C596.6,195.2 581.1,170.5 570.3,163.7 C559.5,157.0 546.5,161.4 541.8,161.0"/>
+<path class="rt" data-l="Detroit" d="M633.0,226.1 C634.8,227.1 637.3,234.1 643.6,232.0 C650.0,229.9 659.7,217.5 671.2,213.4 C682.8,209.3 706.2,208.3 713.1,207.3"/>
+<path class="rt" data-l="Cleveland" d="M633.0,226.1 C634.8,227.1 638.9,231.6 643.6,232.0 C648.4,232.4 651.1,229.8 661.7,228.4 C672.3,227.0 694.3,224.7 707.1,223.8 C719.9,222.8 733.2,223.0 738.4,222.8"/>
+<path class="rt" data-l="Newark" d="M633.0,226.1 C634.8,227.1 638.9,231.6 643.6,232.0 C648.4,232.4 651.1,229.8 661.7,228.4 C672.3,227.0 694.3,224.7 707.1,223.8 C719.9,222.8 730.1,221.9 738.4,222.8 C746.8,223.7 747.9,228.9 757.2,229.1 C766.5,229.3 779.2,226.7 794.4,224.2 C809.7,221.7 836.6,215.5 848.7,214.1 C860.7,212.6 863.8,215.5 866.9,215.8"/>
+<path class="rt" data-l="Indianapolis" d="M633.0,226.1 C634.8,227.1 640.1,226.7 643.6,232.0 C647.1,237.4 649.9,251.5 653.9,258.2 C658.0,264.8 665.4,269.5 667.7,271.7"/>
+<path class="rt" data-l="Columbus" d="M633.0,226.1 C634.8,227.1 640.1,226.7 643.6,232.0 C647.1,237.4 649.9,251.5 653.9,258.2 C658.0,264.8 659.8,270.1 667.7,271.7 C675.7,273.4 692.7,269.9 701.6,268.1 C710.5,266.3 718.1,262.1 721.4,260.9"/>
+<path class="rt" data-l="Nashville" d="M633.0,226.1 C634.8,227.1 640.1,226.7 643.6,232.0 C647.1,237.4 649.9,251.5 653.9,258.2 C658.0,264.8 663.7,263.8 667.7,271.7 C671.8,279.6 678.8,291.7 678.4,305.6 C677.9,319.5 667.3,346.9 665.1,355.1"/>
+<path class="rt" data-l="Atlanta" d="M633.0,226.1 C634.8,227.1 640.1,226.7 643.6,232.0 C647.1,237.4 649.9,251.5 653.9,258.2 C658.0,264.8 663.7,263.8 667.7,271.7 C671.8,279.6 678.8,291.7 678.4,305.6 C677.9,319.5 662.4,343.1 665.1,355.1 C667.8,367.1 686.2,369.2 694.5,377.6 C702.8,385.9 711.5,400.5 714.9,405.1"/>
+<path class="rt" data-l="Charlotte" d="M633.0,226.1 C634.8,227.1 640.1,226.7 643.6,232.0 C647.1,237.4 649.9,251.5 653.9,258.2 C658.0,264.8 663.7,263.8 667.7,271.7 C671.8,279.6 678.8,291.7 678.4,305.6 C677.9,319.5 658.6,347.1 665.1,355.1 C671.6,363.2 704.2,353.3 717.3,353.9 C730.3,354.4 733.4,357.3 743.1,358.7 C752.8,360.1 770.0,361.7 775.4,362.3"/>
+<path class="rt" data-l="St. Louis" d="M633.0,226.1 C632.7,227.5 633.9,229.1 631.4,234.7 C628.8,240.3 621.8,252.9 617.8,259.8 C613.9,266.8 610.8,268.9 607.8,276.2 C604.8,283.4 601.1,299.0 599.8,303.5"/>
+<path class="rt" data-l="Memphis" d="M633.0,226.1 C632.7,227.5 633.9,229.1 631.4,234.7 C628.8,240.3 621.8,252.9 617.8,259.8 C613.9,266.8 610.8,268.9 607.8,276.2 C604.8,283.4 598.8,294.1 599.8,303.5 C600.8,313.0 612.5,319.7 613.7,332.9 C615.0,346.2 608.4,374.6 607.4,382.9"/>
+<path class="rt" data-l="Kansas City" d="M633.0,226.1 C632.7,227.5 633.9,229.1 631.4,234.7 C628.8,240.3 621.8,252.9 617.8,259.8 C613.9,266.8 610.8,268.9 607.8,276.2 C604.8,283.4 607.4,299.9 599.8,303.5 C592.2,307.2 575.0,299.4 562.1,298.1 C549.3,296.8 529.3,296.1 522.8,295.7"/>
+<path class="rt" data-l="Dallas" d="M633.0,226.1 C632.7,227.5 633.9,229.1 631.4,234.7 C628.8,240.3 621.8,252.9 617.8,259.8 C613.9,266.8 610.8,268.9 607.8,276.2 C604.8,283.4 607.4,299.9 599.8,303.5 C592.2,307.2 575.0,299.4 562.1,298.1 C549.3,296.8 537.4,290.7 522.8,295.7 C508.1,300.7 483.0,314.2 474.2,328.0 C465.4,341.9 468.7,360.1 470.2,378.8 C471.6,397.5 480.7,430.2 482.9,440.5"/>
+<path class="rt" data-l="Laredo" d="M633.0,226.1 C632.7,227.5 633.9,229.1 631.4,234.7 C628.8,240.3 621.8,252.9 617.8,259.8 C613.9,266.8 610.8,268.9 607.8,276.2 C604.8,283.4 607.4,299.9 599.8,303.5 C592.2,307.2 575.0,299.4 562.1,298.1 C549.3,296.8 537.4,290.7 522.8,295.7 C508.1,300.7 483.0,314.2 474.2,328.0 C465.4,341.9 468.7,360.1 470.2,378.8 C471.6,397.5 483.9,420.7 482.9,440.5 C481.8,460.2 469.7,484.7 464.0,497.4 C458.3,510.0 455.0,506.1 448.8,516.4 C442.7,526.6 430.7,551.8 427.1,558.9"/>
+<path class="rt" data-l="Omaha" d="M633.0,226.1 C628.7,226.6 614.6,227.4 607.3,229.4 C600.1,231.4 595.0,236.9 589.3,237.9 C583.6,238.9 581.7,235.4 573.2,235.5 C564.7,235.6 550.5,236.6 538.1,238.4 C525.7,240.2 505.5,245.1 499.0,246.4"/>
+<path class="rt" data-l="Denver" d="M633.0,226.1 C628.7,226.6 614.6,227.4 607.3,229.4 C600.1,231.4 595.0,236.9 589.3,237.9 C583.6,238.9 581.7,235.4 573.2,235.5 C564.7,235.6 550.5,236.6 538.1,238.4 C525.7,240.2 507.7,243.4 499.0,246.4 C490.4,249.5 499.7,256.5 486.1,256.7 C472.5,256.9 441.1,244.7 417.2,247.6 C393.3,250.5 355.2,269.5 342.9,273.9"/>
+<path class="rt" data-l="Los Angeles" d="M633.0,226.1 C628.7,226.6 614.6,227.4 607.3,229.4 C600.1,231.4 595.0,236.9 589.3,237.9 C583.6,238.9 581.7,235.4 573.2,235.5 C564.7,235.6 550.5,236.6 538.1,238.4 C525.7,240.2 507.7,243.4 499.0,246.4 C490.4,249.5 499.7,256.5 486.1,256.7 C472.5,256.9 441.1,244.7 417.2,247.6 C393.3,250.5 365.8,268.1 342.9,273.9 C319.9,279.7 302.1,281.0 279.7,282.3 C257.2,283.7 229.3,274.3 208.2,282.0 C187.1,289.6 168.9,316.9 153.0,328.1 C137.2,339.4 124.3,343.5 113.3,349.4 C102.3,355.2 91.3,360.9 86.9,363.2"/>
+</g>
+<g class="shield"><path d="M578.3,174.9 Q588.3,170.9 598.3,174.9 L598.3,180.9 Q598.3,190.9 588.3,192.9 Q578.3,190.9 578.3,180.9 Z" fill="#FFFFFF" stroke="#111418" stroke-width="1.2"/><text x="588.3" y="186.4" text-anchor="middle" font-size="10" font-weight="700" fill="#111418">94</text></g>
+<g class="shield"><path d="M674.3,218.9 Q684.3,214.9 694.3,218.9 L694.3,224.9 Q694.3,234.9 684.3,236.9 Q674.3,234.9 674.3,224.9 Z" fill="#FFFFFF" stroke="#111418" stroke-width="1.2"/><text x="684.3" y="230.4" text-anchor="middle" font-size="10" font-weight="700" fill="#111418">90</text></g>
+<g class="shield"><path d="M823.5,209.6 Q833.5,205.6 843.5,209.6 L843.5,215.6 Q843.5,225.6 833.5,227.6 Q823.5,225.6 823.5,215.6 Z" fill="#FFFFFF" stroke="#111418" stroke-width="1.2"/><text x="833.5" y="221.1" text-anchor="middle" font-size="10" font-weight="700" fill="#111418">80</text></g>
+<g class="shield"><path d="M639.9,238.9 Q649.9,234.9 659.9,238.9 L659.9,244.9 Q659.9,254.9 649.9,256.9 Q639.9,254.9 639.9,244.9 Z" fill="#FFFFFF" stroke="#111418" stroke-width="1.2"/><text x="649.9" y="250.4" text-anchor="middle" font-size="10" font-weight="700" fill="#111418">65</text></g>
+<g class="shield"><path d="M681.9,260.9 Q691.9,256.9 701.9,260.9 L701.9,266.9 Q701.9,276.9 691.9,278.9 Q681.9,276.9 681.9,266.9 Z" fill="#FFFFFF" stroke="#111418" stroke-width="1.2"/><text x="691.9" y="272.4" text-anchor="middle" font-size="10" font-weight="700" fill="#111418">70</text></g>
+<g class="shield"><path d="M599.3,267.4 Q609.3,263.4 619.3,267.4 L619.3,273.4 Q619.3,283.4 609.3,285.4 Q599.3,283.4 599.3,273.4 Z" fill="#FFFFFF" stroke="#111418" stroke-width="1.2"/><text x="609.3" y="278.9" text-anchor="middle" font-size="10" font-weight="700" fill="#111418">55</text></g>
+<g class="shield"><path d="M462.2,345.5 Q472.2,341.5 482.2,345.5 L482.2,351.5 Q482.2,361.5 472.2,363.5 Q462.2,361.5 462.2,351.5 Z" fill="#FFFFFF" stroke="#111418" stroke-width="1.2"/><text x="472.2" y="357.0" text-anchor="middle" font-size="10" font-weight="700" fill="#111418">35</text></g>
+<g class="shield"><path d="M546.1,229.4 Q556.1,225.4 566.1,229.4 L566.1,235.4 Q566.1,245.4 556.1,247.4 Q546.1,245.4 546.1,235.4 Z" fill="#FFFFFF" stroke="#111418" stroke-width="1.2"/><text x="556.1" y="240.9" text-anchor="middle" font-size="10" font-weight="700" fill="#111418">80</text></g>
+<g class="shield"><path d="M371.8,252.2 Q381.8,248.2 391.8,252.2 L391.8,258.2 Q391.8,268.2 381.8,270.2 Q371.8,268.2 371.8,258.2 Z" fill="#FFFFFF" stroke="#111418" stroke-width="1.2"/><text x="381.8" y="263.7" text-anchor="middle" font-size="10" font-weight="700" fill="#111418">76</text></g>
+<g class="shield"><path d="M123.9,331.1 Q133.9,327.1 143.9,331.1 L143.9,337.1 Q143.9,347.1 133.9,349.1 Q123.9,347.1 123.9,337.1 Z" fill="#FFFFFF" stroke="#111418" stroke-width="1.2"/><text x="133.9" y="342.6" text-anchor="middle" font-size="10" font-weight="700" fill="#111418">15</text></g>
+<g class="shield"><path d="M694.5,382.7 Q704.5,378.7 714.5,382.7 L714.5,388.7 Q714.5,398.7 704.5,400.7 Q694.5,398.7 694.5,388.7 Z" fill="#FFFFFF" stroke="#111418" stroke-width="1.2"/><text x="704.5" y="394.2" text-anchor="middle" font-size="10" font-weight="700" fill="#111418">75</text></g>
+<g class="shield"><path d="M748.7,350.0 Q758.7,346.0 768.7,350.0 L768.7,356.0 Q768.7,366.0 758.7,368.0 Q748.7,366.0 748.7,356.0 Z" fill="#FFFFFF" stroke="#111418" stroke-width="1.2"/><text x="758.7" y="361.5" text-anchor="middle" font-size="10" font-weight="700" fill="#111418">40</text></g>
+<circle class="cd" data-l="Milwaukee" cx="631.3" cy="200.1" r="4.2"/>
+<text class="cl" data-l="Milwaukee" x="639.3" y="205.1" text-anchor="start">Milwaukee</text>
+<circle class="cd" data-l="Minneapolis" cx="541.8" cy="161.0" r="4.2"/>
+<text class="cl" data-l="Minneapolis" x="533.8" y="166.0" text-anchor="end">Minneapolis</text>
+<circle class="cd" data-l="Detroit" cx="713.1" cy="207.3" r="4.2"/>
+<text class="cl" data-l="Detroit" x="721.1" y="212.3" text-anchor="start">Detroit</text>
+<circle class="cd" data-l="Cleveland" cx="738.4" cy="222.8" r="4.2"/>
+<text class="cl" data-l="Cleveland" x="746.4" y="227.8" text-anchor="start">Cleveland</text>
+<circle class="cd" data-l="Newark" cx="866.9" cy="215.8" r="4.2"/>
+<text class="cl" data-l="Newark" x="874.9" y="220.8" text-anchor="start">Newark</text>
+<circle class="cd" data-l="Indianapolis" cx="667.7" cy="271.7" r="4.2"/>
+<text class="cl" data-l="Indianapolis" x="659.7" y="276.7" text-anchor="end">Indianapolis</text>
+<circle class="cd" data-l="Columbus" cx="721.4" cy="260.9" r="4.2"/>
+<text class="cl" data-l="Columbus" x="729.4" y="265.9" text-anchor="start">Columbus</text>
+<circle class="cd" data-l="Nashville" cx="665.1" cy="355.1" r="4.2"/>
+<text class="cl" data-l="Nashville" x="673.1" y="360.1" text-anchor="start">Nashville</text>
+<circle class="cd" data-l="Atlanta" cx="714.9" cy="405.1" r="4.2"/>
+<text class="cl" data-l="Atlanta" x="722.9" y="410.1" text-anchor="start">Atlanta</text>
+<circle class="cd" data-l="Charlotte" cx="775.4" cy="362.3" r="4.2"/>
+<text class="cl" data-l="Charlotte" x="783.4" y="367.3" text-anchor="start">Charlotte</text>
+<circle class="cd" data-l="St. Louis" cx="599.8" cy="303.5" r="4.2"/>
+<text class="cl" data-l="St. Louis" x="591.8" y="308.5" text-anchor="end">St. Louis</text>
+<circle class="cd" data-l="Memphis" cx="607.4" cy="382.9" r="4.2"/>
+<text class="cl" data-l="Memphis" x="599.4" y="387.9" text-anchor="end">Memphis</text>
+<circle class="cd" data-l="Kansas City" cx="522.8" cy="295.7" r="4.2"/>
+<text class="cl" data-l="Kansas City" x="514.8" y="300.7" text-anchor="end">Kansas City</text>
+<circle class="cd" data-l="Dallas" cx="482.9" cy="440.5" r="4.2"/>
+<text class="cl" data-l="Dallas" x="474.9" y="445.5" text-anchor="end">Dallas</text>
+<circle class="cd" data-l="Laredo" cx="427.1" cy="558.9" r="4.2"/>
+<text class="cl" data-l="Laredo" x="419.1" y="563.9" text-anchor="end">Laredo</text>
+<circle class="cd" data-l="Omaha" cx="499.0" cy="246.4" r="4.2"/>
+<text class="cl" data-l="Omaha" x="499.0" y="236.4" text-anchor="middle">Omaha</text>
+<circle class="cd" data-l="Denver" cx="342.9" cy="273.9" r="4.2"/>
+<text class="cl" data-l="Denver" x="342.9" y="263.9" text-anchor="middle">Denver</text>
+<circle class="cd" data-l="Los Angeles" cx="86.9" cy="363.2" r="4.2"/>
+<text class="cl" data-l="Los Angeles" x="94.9" y="368.2" text-anchor="start">Los Angeles</text>
+<circle cx="633.0" cy="226.1" r="8" fill="#D53B0D" stroke="#FFFFFF" stroke-width="3"/>
+<text class="hub" x="621.0" y="214.1" text-anchor="end">Elmhurst, IL</text>
 </svg>
-<!--/LANEMAP-->
-    </div>
-    </div>
-  </div>
-</section>
-
-<!-- PEOPLE + PROOF -->
-<section class="section" id="team" style="padding-top:0">
-  <div class="container">
-    <div class="team-head reveal">
-      <div class="sec-head"><span class="eyebrow">Team</span><h2>You get a person, <span class="grey">not a ticket queue.</span></h2><p>The person who quotes your load books it, tracks it and answers when you call. Same contact on every load, not whoever is on shift.</p></div>
-      <div class="sl-ctrl"><button class="sl-btn sl-prev" type="button" aria-label="Previous people">←</button><button class="sl-btn sl-next" type="button" aria-label="Next people">→</button></div>
-    </div>
-    <div class="slider reveal"><div class="track">
-<div class="person"><div class="person-photo"><img width="320" height="360" src="assets/img/ph-team-1.svg?v=317d531b" alt="Placeholder: portrait, account manager, shippers"></div><div class="info"><span class="name"><span class="ph">[Name]</span></span><span class="role">Account manager, shippers</span><span class="direct"><a class="lnk" href="tel:+18473063637" data-track="call">(847) 306-3637</a> <span class="ph">ext. [—]</span></span></div></div>
-<div class="person"><div class="person-photo"><img width="320" height="360" src="assets/img/ph-team-2.svg?v=d53bef80" alt="Placeholder: portrait, director of sales"></div><div class="info"><span class="name"><span class="ph">[Name]</span></span><span class="role">Director of sales</span><span class="direct"><a class="lnk" href="tel:+18473063637" data-track="call">(847) 306-3637</a> <span class="ph">ext. [—]</span></span></div></div>
-<div class="person"><div class="person-photo"><img width="320" height="360" src="assets/img/ph-team-3.svg?v=bda34595" alt="Placeholder: portrait, carrier sales"></div><div class="info"><span class="name"><span class="ph">[Name]</span></span><span class="role">Carrier sales</span><span class="direct"><a class="lnk" href="tel:+18473063637" data-track="call">(847) 306-3637</a> <span class="ph">ext. [—]</span></span></div></div>
-<div class="person"><div class="person-photo"><img width="320" height="360" src="assets/img/ph-team-4.svg?v=04bec2b5" alt="Placeholder: portrait, track and trace"></div><div class="info"><span class="name"><span class="ph">[Name]</span></span><span class="role">Track &amp; trace</span><span class="direct"><a class="lnk" href="tel:+18473063637" data-track="call">(847) 306-3637</a> <span class="ph">ext. [—]</span></span></div></div>
-<div class="person"><div class="person-photo"><img width="320" height="360" src="assets/img/ph-team-5.svg?v=8ce391d5" alt="Placeholder: portrait, billing"></div><div class="info"><span class="name"><span class="ph">[Name]</span></span><span class="role">Billing</span><span class="direct"><a class="lnk" href="tel:+18473063637" data-track="call">(847) 306-3637</a> <span class="ph">ext. [—]</span></span></div></div>
-<div class="person"><div class="person-photo"><img width="320" height="360" src="assets/img/ph-team-6.svg?v=790ed696" alt="Placeholder: portrait, operations manager"></div><div class="info"><span class="name"><span class="ph">[Name]</span></span><span class="role">Operations manager</span><span class="direct"><a class="lnk" href="tel:+18473063637" data-track="call">(847) 306-3637</a> <span class="ph">ext. [—]</span></span></div></div>
-    </div></div>
-    <div class="sl-ctrl sl-bottom"><button class="sl-btn sl-prev" type="button" aria-label="Previous people">←</button><button class="sl-btn sl-next" type="button" aria-label="Next people">→</button></div>
-    <div class="proof-row reveal">
-      <div class="rating">
-          <div class="score"><span class="big">5.0</span><span class="stars">★★★★★</span><span class="count">44 Google reviews</span></div>
-          <blockquote>“We've been working with this company for quite some time. They are very professional … always works hard to approve our quotes, helps with scheduling pick ups and deliveries, and all the updates relating to the shipments we do.”</blockquote>
-          <cite>Daniel Z., Google review <span class="ph">[ask permission before launch]</span></cite>
-        </div>
-      <div class="case">
-          <div class="big"><span class="ph">[18%]</span></div>
-          <p><span class="ph">[Case study: a Midwest manufacturer cut late inbound loads by 18% in one quarter.]</span></p>
-        </div>
-    </div>
-    <div class="cta-line reveal"><a class="btn btn-primary" href="index.html#contact" data-track="quote">Talk to the team <span class="arr">→</span></a><span>or call <a class="tel" href="tel:+18473063637" data-track="call">(847) 306-3637</a></span></div>
-  </div>
-</section>
-
-<!-- WIDE PHOTO BAND -->
-<section class="band">
-  <img loading="lazy" decoding="async" width="1440" height="440" class="band-bg" src="assets/img/ph-highway.svg?v=48ceef0b" alt="Placeholder: trucks on a Chicago interstate at dusk">
-  <div class="band-shade"></div>
-  <div class="container band-inner reveal">
-    <h2>One call covers the load.</h2>
-    <a class="band-phone" href="tel:+18473063637" data-track="call">(847) 306-3637</a>
-  </div>
-</section>
-
-<!-- FAQ for shippers -->
-<section class="section" id="faq">
-  <div class="container">
-    <div class="faq-wrap">
-      <div class="sec-head reveal">
-        <span class="eyebrow">FAQ</span>
-        <h2>Questions shippers ask</h2>
-        <p>Straight answers before you send a load.</p>
-        <div class="cta-line reveal"><a class="btn btn-primary" href="index.html#contact" data-track="quote">Get a quote <span class="arr">→</span></a><span>Didn't find it? Call <a class="tel" href="tel:+18473063637" data-track="call">(847) 306-3637</a></span></div>
       </div>
-      <div class="faq-list reveal">
+      <div>
+        <div class="lane-list">
+<button class="row" type="button" data-l="Milwaukee"><b>Milwaukee, WI</b><i>I-94</i><span>95 mi</span><span>Same day</span></button>
+<button class="row" type="button" data-l="Indianapolis"><b>Indianapolis, IN</b><i>I-65</i><span>185 mi</span><span>1 day</span></button>
+<button class="row" type="button" data-l="Detroit"><b>Detroit, MI</b><i>I-94</i><span>280 mi</span><span>1 day</span></button>
+<button class="row" type="button" data-l="St. Louis"><b>St. Louis, MO</b><i>I-55</i><span>300 mi</span><span>1 day</span></button>
+<button class="row" type="button" data-l="Columbus"><b>Columbus, OH</b><i>I-70</i><span>356 mi</span><span>1 day</span></button>
+<button class="row" type="button" data-l="Minneapolis"><b>Minneapolis, MN</b><i>I-94</i><span>410 mi</span><span>1 day</span></button>
+<button class="row" type="button" data-l="Nashville"><b>Nashville, TN</b><i>I-65</i><span>470 mi</span><span>1 day</span></button>
+<button class="row" type="button" data-l="Atlanta"><b>Atlanta, GA</b><i>I-75</i><span>715 mi</span><span>2 days</span></button>
+<button class="row" type="button" data-l="Newark"><b>Newark, NJ</b><i>I-80</i><span>790 mi</span><span>2 days</span></button>
+<button class="row" type="button" data-l="Dallas"><b>Dallas, TX</b><i>I-35</i><span>950 mi</span><span>2 days</span></button>
+<button class="row" type="button" data-l="Laredo"><b>Laredo, TX</b><i>I-35</i><span>1,350 mi</span><span>3 days</span></button>
+<button class="row" type="button" data-l="Denver"><b>Denver, CO</b><i>I-76</i><span>1,000 mi</span><span>2 days</span></button>
+<button class="row" type="button" data-l="Los Angeles"><b>Los Angeles, CA</b><i>I-15</i><span>2,020 mi</span><span>4 days</span></button>
+        </div>
+        <p class="cap"><span class="ph">Placeholder lanes</span> until Nexus confirms its regular ones. Miles and transit days from Elmhurst, IL. Pick a city to see its route.</p>
+        <div class="callout" style="margin-top:24px"><a class="btn btn-line" href="#contact" data-track="quote">Quote your lane →</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM: who to call, then the people -->
+<section class="sec" id="team">
+  <div class="wrap">
+    <div class="head">
+      <h2>You get a person, not a ticket queue</h2>
+      <p>The person who quotes your load books it, tracks it and answers when you call. Same contact on every load, not whoever is on shift.</p>
+    </div>
+    <div class="desk">
+      <div><h3>New quote</h3><p>Lanes, rates, contract freight</p><a href="tel:+18473063637" data-track="call">(847) 306-3637</a><a href="mailto:sales@nexusfreight.com" data-track="email">sales@nexusfreight.com</a></div>
+      <div><h3>A load on the road</h3><p>Where it is, ETA, appointments</p><a href="tel:+18473063637" data-track="call">(847) 306-3637 <span class="ph">ext. [—]</span></a><span class="ph">[after-hours line]</span></div>
+      <div><h3>Billing</h3><p>Invoices, PODs, statements</p><a href="tel:+18473063637" data-track="call">(847) 306-3637 <span class="ph">ext. [—]</span></a><span class="ph">[billing@]</span></div>
+      <div><h3>Carriers</h3><p>Setup, loads, payments</p><a href="carriers.html">Haul for Nexus →</a><a href="https://highway.com/go/nexus-freight-management" target="_blank" rel="noopener">Onboard on Highway ↗</a></div>
+    </div>
+    <div class="team-head"><h3>The people on your loads</h3><div class="sl-ctrl"><button class="sl-btn sl-prev" type="button" aria-label="Previous people">←</button><button class="sl-btn sl-next" type="button" aria-label="Next people">→</button></div></div><div class="slider"><div class="track">
+<div class="person"><div class="person-photo"><img width="320" height="360" loading="lazy" src="assets/img/ph-team-1.svg?v=317d531b" alt="Placeholder: portrait, account manager, shippers"></div><div class="info"><span class="name"><span class="ph">[Name]</span></span><span class="role">Account manager, shippers</span><span class="direct"><a href="tel:+18473063637" data-track="call">(847) 306-3637</a> <span class="ph">ext. [—]</span></span></div></div>
+<div class="person"><div class="person-photo"><img width="320" height="360" loading="lazy" src="assets/img/ph-team-2.svg?v=d53bef80" alt="Placeholder: portrait, director of sales"></div><div class="info"><span class="name"><span class="ph">[Name]</span></span><span class="role">Director of sales</span><span class="direct"><a href="tel:+18473063637" data-track="call">(847) 306-3637</a> <span class="ph">ext. [—]</span></span></div></div>
+<div class="person"><div class="person-photo"><img width="320" height="360" loading="lazy" src="assets/img/ph-team-3.svg?v=bda34595" alt="Placeholder: portrait, carrier sales"></div><div class="info"><span class="name"><span class="ph">[Name]</span></span><span class="role">Carrier sales</span><span class="direct"><a href="tel:+18473063637" data-track="call">(847) 306-3637</a> <span class="ph">ext. [—]</span></span></div></div>
+<div class="person"><div class="person-photo"><img width="320" height="360" loading="lazy" src="assets/img/ph-team-4.svg?v=04bec2b5" alt="Placeholder: portrait, track and trace"></div><div class="info"><span class="name"><span class="ph">[Name]</span></span><span class="role">Track &amp; trace</span><span class="direct"><a href="tel:+18473063637" data-track="call">(847) 306-3637</a> <span class="ph">ext. [—]</span></span></div></div>
+<div class="person"><div class="person-photo"><img width="320" height="360" loading="lazy" src="assets/img/ph-team-5.svg?v=8ce391d5" alt="Placeholder: portrait, billing"></div><div class="info"><span class="name"><span class="ph">[Name]</span></span><span class="role">Billing</span><span class="direct"><a href="tel:+18473063637" data-track="call">(847) 306-3637</a> <span class="ph">ext. [—]</span></span></div></div>
+<div class="person"><div class="person-photo"><img width="320" height="360" loading="lazy" src="assets/img/ph-team-6.svg?v=790ed696" alt="Placeholder: portrait, operations manager"></div><div class="info"><span class="name"><span class="ph">[Name]</span></span><span class="role">Operations manager</span><span class="direct"><a href="tel:+18473063637" data-track="call">(847) 306-3637</a> <span class="ph">ext. [—]</span></span></div></div>
+</div></div><div class="sl-ctrl sl-bottom"><button class="sl-btn sl-prev" type="button" aria-label="Previous people">←</button><button class="sl-btn sl-next" type="button" aria-label="Next people">→</button></div>
+
+    <div class="proof-row">
+      <div class="review">
+        <div class="score"><b>5.0</b><span class="stars">★★★★★</span><span>44 Google reviews</span></div>
+        <div><blockquote>“We've been working with this company for quite some time. They are very professional … always works hard to approve our quotes, helps with scheduling pick ups and deliveries, and all the updates relating to the shipments we do.”</blockquote><cite>Daniel Z., Google review <span class="ph">[ask permission before launch]</span></cite></div>
+      </div>
+      <div class="case">
+        <b><span class="ph">[18%]</span></b>
+        <p><span class="ph">[Case study: a Midwest manufacturer cut late inbound loads by 18% in one quarter.]</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CALL BAND -->
+<section class="call-band">
+  <div class="wrap">
+    <div><h2>One call covers the load</h2><p>Mon–Fri, 8am–5pm Central, from our office in Elmhurst.</p></div>
+    <a class="big" href="tel:+18473063637" data-track="call">(847) 306-3637</a>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec" id="faq">
+  <div class="wrap faq">
+    <div>
+      <h2>Questions shippers ask</h2>
+      <p class="lede">Straight answers before you send a load. Didn't find yours? Call <a class="tel" href="tel:+18473063637" data-track="call">(847) 306-3637</a>.</p>
+    </div>
+    <div class="faq-list">
 <details class="faq-item" open><summary>How fast do I get a rate?<span class="pm">+</span></summary><div class="faq-a">Usually within <span class="ph">[30 min]</span> on business days, and always the same business day. Send the lane, dates, equipment and weight, or call.</div></details>
 <details class="faq-item"><summary>Do you own trucks?<span class="pm">+</span></summary><div class="faq-a">No. Nexus is a licensed property broker (MC-886623). We arrange your freight with authorized motor carriers that we vet and name before pickup.</div></details>
-<details class="faq-item"><summary>How do you vet carriers?<span class="pm">+</span></summary><div class="faq-a">Every carrier clears the same checks before a load: live FMCSA authority, insurance verified with the insurer, identity screening through Highway, safety history, and a no-re-brokering clause on the rate confirmation. <a class="link-arrow" href="#vetting">See the process <span class="arr">→</span></a></div></details>
-<details class="faq-item"><summary>What equipment do you cover?<span class="pm">+</span></summary><div class="faq-a">Dry van <a class="link-arrow" href="full-truckload.html">truckload</a>, <a class="link-arrow" href="refrigerated.html">refrigerated</a>, <a class="link-arrow" href="flatbed.html">flatbed and oversize</a>, and <a class="link-arrow" href="ltl.html">LTL and partials</a>.</div></details>
+<details class="faq-item"><summary>How do you vet carriers?<span class="pm">+</span></summary><div class="faq-a">Every carrier clears the same checks before a load: live FMCSA authority, insurance verified with the insurer, identity screening through Highway, safety history, and a no-re-brokering clause on the rate confirmation. <a href="#vetting">See the process →</a></div></details>
+<details class="faq-item"><summary>What equipment do you cover?<span class="pm">+</span></summary><div class="faq-a">Dry van <a href="full-truckload.html">truckload</a>, <a href="refrigerated.html">refrigerated</a>, <a href="flatbed.html">flatbed and oversize</a>, and <a href="ltl.html">LTL and partials</a>.</div></details>
 <details class="faq-item"><summary>Where do you ship?<span class="pm">+</span></summary><div class="faq-a">Most loads start in Chicagoland and run across the Midwest, with long-haul lanes across the US <span class="ph">[confirm main lanes]</span>.</div></details>
 <details class="faq-item"><summary>How do I track my shipment?<span class="pm">+</span></summary><div class="faq-a">Your contact sends pickup confirmation and ETA updates, and calls you if anything slips. Carriers run <span class="ph">[ELD or app]</span> tracking from pickup.</div></details>
 <details class="faq-item"><summary>What if freight is late or damaged?<span class="pm">+</span></summary><div class="faq-a"><span class="ph">[Confirm with Nexus: how claims are filed and handled, and typical timelines.]</span></div></details>
 <details class="faq-item"><summary>What do you need to quote a load?<span class="pm">+</span></summary><div class="faq-a">Pickup and delivery ZIP codes, dates, equipment, commodity, pallet count or dimensions, weight, and any appointments or accessorials.</div></details>
-      </div>
     </div>
   </div>
 </section>
 
-<!-- CONTACT: one form + office info -->
-<section class="section tint-warm" id="contact">
-  <div class="container">
-    <div class="sec-head reveal">
-      <span class="eyebrow">Request a quote</span>
-      <h2>Tell us about the load. <span class="grey">A firm rate comes back within <span class="ph">[30 min]</span> on business days.</span></h2>
+<!-- CONTACT -->
+<section class="sec panel" id="contact">
+  <div class="wrap">
+    <div class="head">
+      <h2>Tell us about the load</h2>
+      <p>A firm rate comes back within <span class="ph">[30 min]</span> on business days. We only use your details to answer this request.</p>
     </div>
-    <div class="cta">
-      <aside class="office reveal">
-        <figure class="photo"><img loading="lazy" decoding="async" width="480" height="300" src="assets/img/ph-office.svg?v=53c10a88" alt="Placeholder: the Nexus team at work in Elmhurst"></figure>
-        <div class="office-list">
-          <div><span class="k">Office</span><span class="v"><a class="lnk" href="https://www.google.com/maps/search/?api=1&amp;query=Nexus+Freight+Management+Inc+768+N+Industrial+Dr+Elmhurst+IL" target="_blank" rel="noopener">768 N Industrial Dr, Elmhurst, IL 60126</a></span></div>
-          <div><span class="k">Phone</span><span class="v"><a class="lnk" href="tel:+18473063637" data-track="call">(847) 306-3637</a></span></div>
-          <div><span class="k">Email</span><span class="v"><a class="lnk" href="mailto:sales@nexusfreight.com" data-track="email">sales@nexusfreight.com</a></span></div>
-          <div><span class="k">Hours</span><span class="v">Mon–Fri, 8am–5pm CT · loads in transit: <span class="ph">[after-hours line]</span></span></div>
-        </div>
-      </aside>
-      <form class="form-card reveal" style="--d:.1s" action="#">
+    <div class="contact">
+      <form class="form form-card" action="#">
         <div class="form-row">
           <div class="field"><label>Company</label><div class="input muted">Company name</div></div>
           <div class="field"><label>Your name</label><div class="input muted">Full name</div></div>
@@ -409,46 +424,99 @@
           <div class="field"><label>Work email</label><div class="input muted">name@company.com</div></div>
           <div class="field"><label>Phone</label><div class="input muted">(000) 000-0000</div></div>
         </div>
-        <div class="form-row">
+        <div class="form-row four">
           <div class="field"><label>Pickup ZIP</label><div class="input muted">60126</div></div>
           <div class="field"><label>Delivery ZIP</label><div class="input muted">43215</div></div>
           <div class="field"><label>Equipment</label><div class="input js-eq">Dry van 53′ <span class="caret">▾</span></div></div>
           <div class="field"><label>Pickup date</label><div class="input muted">MM / DD</div></div>
         </div>
         <div class="field"><label>Commodity, weight, anything we should know</label><div class="input area muted">e.g. 22 pallets, 38,000 lb, dock-to-dock, appointment at delivery</div></div>
-        <div class="form-foot"><span class="small">We only use your details to answer this request.</span><a class="btn btn-primary" href="#" data-track="quote_submit">Send request <span class="arr">→</span></a></div>
+        <div class="form-foot"><small>Prefer email? <a href="mailto:sales@nexusfreight.com" data-track="email">sales@nexusfreight.com</a></small><a class="btn btn-primary" href="#" data-track="quote_submit">Send request →</a></div>
       </form>
+      <aside class="office">
+        <div><span class="k">Office</span><a class="v" href="https://www.google.com/maps/search/?api=1&amp;query=Nexus+Freight+Management+Inc+768+N+Industrial+Dr+Elmhurst+IL" target="_blank" rel="noopener">768 N Industrial Dr, Elmhurst, IL 60126</a></div>
+        <div><span class="k">Phone</span><a class="v" href="tel:+18473063637" data-track="call">(847) 306-3637</a></div>
+        <div><span class="k">Email</span><a class="v" href="mailto:sales@nexusfreight.com" data-track="email">sales@nexusfreight.com</a></div>
+        <div><span class="k">Hours</span><span class="v">Mon–Fri, 8am–5pm CT</span><span class="k">Loads in transit: <span class="ph">[after-hours line]</span></span></div>
+        <figure><img loading="lazy" width="480" height="300" src="assets/img/ph-office.svg?v=53c10a88" alt="Placeholder: the Nexus team at work in Elmhurst"></figure>
+      </aside>
     </div>
   </div>
 </section>
 
-<!--FOOTER-->
+
 </main>
+
 <footer class="footer">
-  <div class="container">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <img width="400" height="86" src="assets/img/logo-nexus-white.png?v=3c0eeef6" alt="Nexus Freight Management">
+  <div class="wrap">
+    <div class="f-top">
+      <div class="f-brand">
+        <img width="400" height="86" loading="lazy" src="assets/img/logo-nexus-white.png?v=3c0eeef6" alt="Nexus Freight Management">
         <p>Nexus Freight Management Inc is a licensed property broker (MC-886623, USDOT 2550962). Nexus arranges transportation with authorized motor carriers and does not operate trucks.</p>
       </div>
-      <div class="footer-cols">
-        <div class="footer-col"><span class="h">Services</span><a href="full-truckload.html">Full truckload</a><a href="refrigerated.html">Refrigerated</a><a href="flatbed.html">Flatbed & over-dimensional</a><a href="ltl.html">LTL & partials</a><a href="warehousing.html">Warehousing</a><a href="index.html#contact">Request a quote</a></div>
-        <div class="footer-col"><span class="h">Company</span><a href="about.html">About</a><a href="index.html#team">Team</a><a href="index.html#vetting">Carrier vetting</a><a href="blog.html">Blog</a><a href="privacy.html">Privacy policy</a><a href="https://safer.fmcsa.dot.gov/query.asp?searchtype=ANY&amp;query_type=queryCarrierSnapshot&amp;query_param=USDOT&amp;query_string=2550962" target="_blank" rel="noopener">FMCSA record</a></div>
-        <div class="footer-col"><span class="h">Carriers</span><a href="carriers.html">Haul for Nexus</a><a href="https://highway.com/go/nexus-freight-management" target="_blank" rel="noopener">Start onboarding ↗</a></div>
-        <div class="footer-col"><span class="h">Contact</span><a href="tel:+18473063637" data-track="call">(847) 306-3637</a><a href="mailto:sales@nexusfreight.com" data-track="email">sales@nexusfreight.com</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Nexus+Freight+Management+Inc+768+N+Industrial+Dr+Elmhurst+IL" target="_blank" rel="noopener">768 N Industrial Dr<br>Elmhurst, IL 60126</a><span class="f-hours">Mon–Fri 8am–5pm CT</span></div>
+      <div class="f-cols">
+        <div class="f-col"><span class="h">Services</span><a href="full-truckload.html">Full truckload</a><a href="refrigerated.html">Refrigerated</a><a href="flatbed.html">Flatbed &amp; over-dimensional</a><a href="ltl.html">LTL &amp; partials</a><a href="warehousing.html">Warehousing</a></div>
+        <div class="f-col"><span class="h">Company</span><a href="about.html">About</a><a href="index.html#team">Team</a><a href="index.html#vetting">Carrier vetting</a><a href="blog.html">Blog</a><a href="privacy.html">Privacy policy</a></div>
+        <div class="f-col"><span class="h">Carriers</span><a href="carriers.html">Haul for Nexus</a><a href="https://highway.com/go/nexus-freight-management" target="_blank" rel="noopener">Start onboarding ↗</a><a href="https://safer.fmcsa.dot.gov/query.asp?searchtype=ANY&amp;query_type=queryCarrierSnapshot&amp;query_param=USDOT&amp;query_string=2550962" target="_blank" rel="noopener">FMCSA record ↗</a></div>
+        <div class="f-col"><span class="h">Contact</span><a href="tel:+18473063637" data-track="call">(847) 306-3637</a><a href="mailto:sales@nexusfreight.com" data-track="email">sales@nexusfreight.com</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Nexus+Freight+Management+Inc+768+N+Industrial+Dr+Elmhurst+IL" target="_blank" rel="noopener">768 N Industrial Dr<br>Elmhurst, IL 60126</a></div>
       </div>
     </div>
-    <div class="footer-bottom">
-      <span>© 2026 Nexus Freight Management Inc · <a class="lnk" href="https://www.google.com/maps/search/?api=1&amp;query=Nexus+Freight+Management+Inc+768+N+Industrial+Dr+Elmhurst+IL" target="_blank" rel="noopener">768 N Industrial Dr, Elmhurst, IL 60126</a></span>
-      <span><a class="lnk" href="mailto:sales@nexusfreight.com" data-track="email">sales@nexusfreight.com</a> · <a class="lnk" href="tel:+18473063637" data-track="call">(847) 306-3637</a> · <a class="lnk" href="privacy.html">Privacy</a></span>
-    </div>
+    <div class="f-bottom"><span>© 2026 Nexus Freight Management Inc</span><span>Mon–Fri 8am–5pm CT · <a href="privacy.html">Privacy</a></span></div>
   </div>
 </footer>
-<!--/FOOTER-->
 
-<!--SCRIPTS-->
 <div class="mbar" id="mbar"><a class="call" href="tel:+18473063637" data-track="call"><b>📞 (847) 306-3637</b><small>Call now</small></a><a class="quote" href="index.html#contact" data-track="quote">Get a quote →</a></div>
+
+<script>
+  /* Quote card: equipment tabs, preselected by ?eq= from the service pages */
+  (function () {
+    var all = document.querySelectorAll('.q-modes button');
+    function pick(b) { [].forEach.call(all, function (x) { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); }); }
+    [].forEach.call(all, function (b) { b.addEventListener('click', function () { pick(b); }); });
+    var m = location.search.match(/eq=(\w+)/);
+    if (m) [].forEach.call(all, function (b) { if (b.getAttribute('data-eq') === m[1]) pick(b); });
+  })();
+  /* Lanes: hover, focus or tap a city in the list to light its route on the map */
+  (function () {
+    var map = document.querySelector('.map'); if (!map) return;
+    function on(l) {
+      map.classList.toggle('has-on', !!l);
+      [].forEach.call(map.querySelectorAll('[data-l]'), function (e) { e.classList.toggle('on', e.getAttribute('data-l') === l); });
+      [].forEach.call(document.querySelectorAll('.lane-list .row'), function (r) { r.classList.toggle('on', r.getAttribute('data-l') === l); });
+    }
+    [].forEach.call(document.querySelectorAll('.lane-list .row'), function (r) {
+      var l = r.getAttribute('data-l');
+      r.addEventListener('mouseenter', function () { on(l); });
+      r.addEventListener('focus', function () { on(l); });
+      r.addEventListener('click', function () { on(r.classList.contains('on') && matchMedia('(hover: none)').matches ? null : l); });
+    });
+    document.querySelector('.lane-list').addEventListener('mouseleave', function () { on(null); });
+  })();
+</script>
+<script>
+  /* Trucks in service lists draw in when they scroll into view */
+  (function () {
+    var rows = document.querySelectorAll('.svc, .draw');
+    if (!document.documentElement.classList.contains('anim') || !('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: .35 });
+    [].forEach.call(rows, function (r, i) { r.style.setProperty('--d', (i % 5) * 0.12 + 's'); io.observe(r); });
+  })();
+  /* Office clock in the top strip: open / closed by Chicago time, Mon–Fri 8am–5pm */
+  (function () {
+    var el = document.getElementById('open'); if (!el || !window.Intl) return;
+    try {
+      var p = {}; new Intl.DateTimeFormat('en-US', { timeZone: 'America/Chicago', weekday: 'short', hour: 'numeric', minute: '2-digit', hour12: true })
+        .formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
+      var h24 = Number(new Intl.DateTimeFormat('en-US', { timeZone: 'America/Chicago', hour: 'numeric', hourCycle: 'h23' }).format(new Date()));
+      var wd = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'].indexOf(p.weekday) >= 0, open = wd && h24 >= 8 && h24 < 17;
+      var time = p.hour + ':' + p.minute + ' ' + p.dayPeriod;
+      el.classList.toggle('is-open', open);
+      el.lastChild.textContent = open ? 'Open now · ' + time + ' in Elmhurst' : 'Closed now · ' + time + ' in Elmhurst · opens 8am CT' + (wd && h24 < 8 ? '' : (p.weekday === 'Fri' || !wd ? ' Monday' : ' tomorrow'));
+    } catch (e) {}
+  })();
+</script>
 <script src="assets/site.js?v=fe7e9eb2" defer></script>
-<!--/SCRIPTS-->
 </body>
 </html>

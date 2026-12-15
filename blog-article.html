@@ -15,18 +15,17 @@
 <meta property="og:image" content="https://nexusfreight.com/assets/img/og-image.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0F1419">
+<meta name="theme-color" content="#0B0E11">
 <link rel="icon" href="assets/img/favicon-32.png?v=1ab4cd3b" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=4abcfe99">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
-<link rel="stylesheet" href="assets/site.css?v=464c6708">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&amp;display=swap">
+<link rel="stylesheet" href="assets/site.css?v=38f2278b">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": ["Organization", "LocalBusiness"], "@id": "https://nexusfreight.com/#org", "name": "Nexus Freight Management Inc", "url": "https://nexusfreight.com/", "logo": "https://nexusfreight.com/assets/img/logo-nexus-dark.png", "image": "https://nexusfreight.com/assets/img/og-image.jpg", "description": "Licensed freight broker in Elmhurst, Illinois. Full truckload, refrigerated, flatbed and LTL freight on vetted carriers.", "telephone": "+1-847-306-3637", "email": "sales@nexusfreight.com", "foundingDate": "2014", "address": {"@type": "PostalAddress", "streetAddress": "768 N Industrial Dr", "addressLocality": "Elmhurst", "addressRegion": "IL", "postalCode": "60126", "addressCountry": "US"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.9225, "longitude": -87.9473}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "17:00"}], "areaServed": {"@type": "Country", "name": "United States"}, "identifier": [{"@type": "PropertyValue", "propertyID": "USDOT", "value": "2550962"}, {"@type": "PropertyValue", "propertyID": "MC", "value": "MC-886623"}]}, {"@type": "Article", "headline": "How to check a freight broker before you tender a load", "description": "A five-minute FMCSA check: broker authority, the $75,000 bond, matching contact details and the carrier's name before pickup.", "image": "https://nexusfreight.com/assets/img/og-image.jpg", "author": {"@type": "Person", "name": "[Author name]"}, "publisher": {"@id": "https://nexusfreight.com/#org"}, "datePublished": "2026-12-01", "mainEntityOfPage": "https://nexusfreight.com/blog/how-to-check-a-freight-broker"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://nexusfreight.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://nexusfreight.com/blog"}, {"@type": "ListItem", "position": 3, "name": "How to check a freight broker", "item": "https://nexusfreight.com/blog/how-to-check-a-freight-broker"}]}]}</script>
 <script>
-  /* ?bg=a…f background variant (default d) · ?figma = html.to.figma capture: no motion, nothing sticky */
+  /* ?figma = html.to.figma capture: no motion, nothing sticky. Motion also off for prefers-reduced-motion */
   (function () {
     var q = location.search, d = document.documentElement;
-    var m = q.match(/bg=([a-f])/); d.setAttribute('data-bg', m ? m[1] : 'd');
     var still = /figma/.test(q) || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
     if (!still && 'IntersectionObserver' in window) d.classList.add('anim');
     if (/figma/.test(q)) d.classList.add('figma');
@@ -34,18 +33,18 @@
 </script>
 </head>
 <body>
-
-<!--HEADER-->
 <a class="skip" href="#main">Skip to content</a>
-<div class="utility">
-  <div class="container">
-    <div class="left"><span class="hide-m">Licensed property broker</span><span><b>MC-886623</b></span><span><b>USDOT 2550962</b></span></div>
-    <div class="right"><span class="hide-m">Mon–Fri 8am–5pm CT</span><a class="carrier-link" href="carriers.html"><span class="hide-m">Carriers: </span>Haul for Nexus →</a><a class="hide-m" href="tel:+18473063637" data-track="call">(847) 306-3637</a></div>
+
+<!-- Top strip: licence numbers, the office clock (set by the script at the end), carriers link -->
+<div class="strip">
+  <div class="wrap">
+    <div class="l"><span class="hide-m">Licensed property broker</span><b>MC-886623</b><b>USDOT 2550962</b></div>
+    <div class="r"><span class="open hide-m" id="open"><i></i><span>Mon–Fri 8am–5pm CT</span></span><a href="carriers.html"><span class="hide-m">Carriers: </span>Haul for Nexus →</a></div>
   </div>
 </div>
-<!-- Header: sticky on the live page, solid once scrolled; static for ?figma capture -->
+
 <header class="header">
-  <div class="container">
+  <div class="wrap">
     <a class="logo" href="index.html"><img width="400" height="86" src="assets/img/logo-nexus-white.png?v=3c0eeef6" alt="Nexus Freight Management"></a>
     <nav class="nav" aria-label="Main">
       <div class="nav-dd">
@@ -53,8 +52,8 @@
         <div class="dd"><div class="dd-inner">
           <a href="full-truckload.html">Full truckload<small>53′ dry van, spot or contract</small></a>
           <a href="refrigerated.html">Refrigerated<small>Frozen and chilled, set point on the rate con</small></a>
-          <a href="flatbed.html">Flatbed & over-dimensional<small>Steel, machinery, permits and escorts</small></a>
-          <a href="ltl.html">LTL & partials<small>When a full trailer is more truck than you need</small></a>
+          <a href="flatbed.html">Flatbed &amp; over-dimensional<small>Steel, machinery, permits and escorts</small></a>
+          <a href="ltl.html">LTL &amp; partials<small>When a full trailer is more truck than you need</small></a>
           <a href="warehousing.html">Warehousing<small>Storage and cross-dock in Chicagoland</small></a>
           <a class="all" href="index.html#services">All services →</a>
         </div></div>
@@ -72,7 +71,7 @@
     </div>
   </div>
   <div class="mnav" id="mnav" hidden>
-    <div class="mnav-top"><a class="logo" href="index.html"><img width="400" height="86" src="assets/img/logo-nexus-white.png?v=3c0eeef6" alt="Nexus Freight Management"></a><button class="menu-close" type="button" aria-label="Close menu"><span></span><span></span></button></div>
+    <div class="mnav-top"><a class="logo" href="index.html"><img width="400" height="86" src="assets/img/logo-nexus-dark.png?v=b1c02811" alt="Nexus Freight Management"></a><button class="menu-close" type="button" aria-label="Close menu"><span></span><span></span></button></div>
     <span class="m-h">Services</span>
     <div class="m-sub">
       <a href="full-truckload.html">Full truckload</a>
@@ -85,34 +84,42 @@
     <a href="index.html#lanes">Lanes</a>
     <a href="about.html">About</a>
     <a href="carriers.html">Carriers</a>
-    <a href="blog.html">Blog</a>
     <a href="index.html#contact">Contact</a>
     <div class="m-foot">
       <a class="m-phone" href="tel:+18473063637" data-track="call">(847) 306-3637</a>
-      <a class="btn btn-primary btn-block" href="index.html#contact" data-track="quote">Get a quote <span class="arr">→</span></a>
+      <a class="btn btn-primary btn-block" href="index.html#contact" data-track="quote">Get a quote →</a>
       <span class="m-meta">Mon–Fri 8am–5pm CT</span><span class="m-meta">MC-886623 · USDOT 2550962</span>
     </div>
   </div>
 </header>
-<main id="main">
-<!--/HEADER-->
 
-<section class="hero page-hero art">
-  <div class="container page-hero-inner rise">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><a href="blog.html">Blog</a><span class="sep">/</span><span>Broker checks</span></nav>
-    <span class="eyebrow">Broker checks</span>
-    <h1>How to check a freight broker before you tender a load</h1>
-    <div class="art-meta"><span><span class="ph">[Author name]</span></span><span class="dot">·</span><span><span class="ph">[Date]</span></span><span class="dot">·</span><span>7 min read</span></div>
+<main id="main">
+
+
+<section class="phero short">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><a href="blog.html">Blog</a><span class="sep">/</span><span aria-current="page">Broker checks</span></nav>
+    <div class="ph-grid solo">
+      <div class="ph-copy">
+        <p class="kind"><span><b>Broker checks</b>For shippers</span></p>
+        <h1>How to check a freight broker before you tender a load</h1>
+        
+        <div class="art-meta"><span><span class="ph">[Author name]</span></span><span><span class="ph">[Date]</span></span><span>7 min read</span></div>
+      </div>
+      
+    </div>
   </div>
 </section>
 
-<div class="container art-cover"><div class="shot rise" style="--d:.15s"><span class="cover-tag">Cover: a shipper on the phone at a dock office, FMCSA record open on a laptop. 1600×900.</span></div></div>
+<section class="sec art-top">
+  <div class="wrap"><figure class="shot light"><span>Cover: a shipper on the phone at a dock office, FMCSA record open on a laptop. 1600×900.</span></figure></div>
+</section>
 
-<section class="section">
-  <div class="container art-layout">
+<section class="sec art-body">
+  <div class="wrap doc">
     <nav class="toc" aria-label="In this article"><span class="h">In this article</span><a href="#why">Why it matters</a><a href="#authority">1. Broker authority</a><a href="#bond">2. The $75,000 bond</a><a href="#match">3. Do the details match?</a><a href="#carrier">4. Who is hauling it</a><a href="#flags">Red flags</a><a href="#checklist">Checklist</a></nav>
     <article class="prose">
-      <div class="callout"><b>Template + draft</b>This page is the blog article template, filled with a first draft so the layout shows real text. Facts are limited to what anyone can check on FMCSA; review before publishing.</div>
+            <div class="note"><b>Template + draft</b>This page is the blog article template, filled with a first draft so the layout shows real text. Facts are limited to what anyone can check on FMCSA; review before publishing.</div>
       <p class="lead">Handing a load to the wrong broker can cost more than the freight: double brokering, a carrier nobody vetted, or a truck that never shows. Five minutes on the FMCSA website tells you most of what you need to know.</p>
 
       <h2 id="why">Why it matters</h2>
@@ -125,11 +132,11 @@
         <li><strong>Operating status</strong> should be authorized, not inactive or revoked.</li>
         <li>Note how long the authority has been active. A very new authority isn't a crime, but it is a reason to ask more questions.</li>
       </ul>
-      <figure><div class="shot light"><span class="cover-tag">Screenshot: the FMCSA SAFER company snapshot, with the entity type and operating status highlighted.</span></div><figcaption>The company snapshot on SAFER shows the entity type, USDOT number and operating status.</figcaption></figure>
+      <figure><div class="shot light"><span>Screenshot: the FMCSA SAFER company snapshot, with the entity type and operating status highlighted.</span></div><figcaption>The company snapshot on SAFER shows the entity type, USDOT number and operating status.</figcaption></figure>
 
       <h2 id="bond">2. Confirm the $75,000 bond</h2>
       <p>Brokers must keep a $75,000 surety bond (form BMC-84) or trust fund (BMC-85) on file with FMCSA. It is there so carriers and shippers have recourse if a broker doesn't pay. You can see it in FMCSA's licensing and insurance records for the company.</p>
-      <div class="callout"><b>Quick test</b>If the broker can't tell you its MC number on the first call, or the bond isn't on file, stop there.</div>
+      <div class="note"><b>Quick test</b>If the broker can't tell you its MC number on the first call, or the bond isn't on file, stop there.</div>
 
       <h2 id="match">3. Do the details match?</h2>
       <p>Fraud often uses a real broker's name with someone else's phone and email. Compare what you are given with the FMCSA record:</p>
@@ -143,7 +150,7 @@
         </tbody>
       </table>
 
-      <div class="art-cta"><div><b>Want to check us right now?</b><span>Nexus is MC-886623, USDOT 2550962. Or call <a href="tel:+18473063637" data-track="call">(847) 306-3637</a>.</span></div><a class="btn btn-primary" href="https://safer.fmcsa.dot.gov/query.asp?searchtype=ANY&amp;query_type=queryCarrierSnapshot&amp;query_param=USDOT&amp;query_string=2550962" target="_blank" rel="noopener">Verify on FMCSA <span class="arr">↗</span></a></div>
+      <div class="art-cta"><div><b>Want to check us right now?</b><span>Nexus is MC-886623, USDOT 2550962. Or call <a href="tel:+18473063637" data-track="call">(847) 306-3637</a>.</span></div><a class="btn btn-primary" href="https://safer.fmcsa.dot.gov/query.asp?searchtype=ANY&amp;query_type=queryCarrierSnapshot&amp;query_param=USDOT&amp;query_string=2550962" target="_blank" rel="noopener">Verify on FMCSA ↗</a></div>
 
       <h2 id="carrier">4. Ask who is hauling it</h2>
       <p>A good broker names the carrier before pickup: company name, MC number and driver contact. The rate confirmation between broker and carrier should forbid re-brokering, so the truck at your dock is the one you were told about.</p>
@@ -167,58 +174,74 @@
       </ul>
 
       <div class="author">
-        <img width="320" height="360" src="assets/img/ph-team-2.svg?v=d53bef80" alt="Placeholder: author portrait">
+        <img src="assets/img/ph-team-2.svg?v=d53bef80" alt="Placeholder: author portrait">
         <div><b><span class="ph">[Author name]</span></b><span><span class="ph">[Role]</span>, Nexus Freight Management · <a class="lnk" href="tel:+18473063637" data-track="call">(847) 306-3637</a></span></div>
       </div>
     </article>
   </div>
 </section>
 
-<section class="section tint" style="padding-top:0">
-  <div class="container">
-    <div class="sec-head reveal"><span class="eyebrow">Keep reading</span><h2>More for shippers.</h2></div>
-    <div class="post-grid">
-      <a class="post reveal" href="blog-article.html"><div class="post-cover sm"><span class="cover-tag">Cover: trailer doors sealed at a dock</span></div><div class="post-meta"><span class="eyebrow">Freight fraud</span><span class="dot">·</span><span>5 min read</span></div><h3>Double brokering: seven warning signs a shipper can spot</h3></a>
-      <a class="post reveal" style="--d:.08s" href="blog-article.html"><div class="post-cover sm"><span class="cover-tag">Cover: a rate confirmation on a clipboard</span></div><div class="post-meta"><span class="eyebrow">Paperwork</span><span class="dot">·</span><span>4 min read</span></div><h3>What a rate confirmation should say about your load</h3></a>
-      <a class="post reveal" style="--d:.16s" href="blog-article.html"><div class="post-cover sm"><span class="cover-tag">Cover: Chicago interstate from above</span></div><div class="post-meta"><span class="eyebrow">Rates</span><span class="dot">·</span><span>6 min read</span></div><h3>What moves truckload rates out of Chicagoland</h3></a>
-    </div>
+<section class="sec panel">
+  <div class="wrap">
+    <div class="head"><h2>More for shippers</h2><div></div></div>
+    <div class="posts"><a class="post" href="blog-article.html"><figure class="shot light"><span>Cover: trailer doors sealed at a dock, close-up of the seal</span></figure><div class="meta"><span>Freight fraud</span><span>5 min read</span></div><h3>Double brokering: seven warning signs a shipper can spot</h3></a><a class="post" href="blog-article.html"><figure class="shot light"><span>Cover: a rate confirmation on a clipboard, carrier name highlighted</span></figure><div class="meta"><span>Paperwork</span><span>4 min read</span></div><h3>What a rate confirmation should say about your load</h3></a><a class="post" href="blog-article.html"><figure class="shot light"><span>Cover: Chicago interstate interchange from above, trucks in traffic</span></figure><div class="meta"><span>Rates</span><span>6 min read</span></div><h3>What moves truckload rates out of Chicagoland</h3></a></div>
   </div>
 </section>
 
-<section class="blog-cta">
-  <div class="container blog-cta-inner reveal">
-    <div><span class="eyebrow">Have a load this week?</span><h2>Send the lane. Get a firm rate back.</h2></div>
-    <div class="blog-cta-actions"><a class="btn btn-primary" href="index.html#contact" data-track="quote">Get a quote <span class="arr">→</span></a><a class="band-phone sm" href="tel:+18473063637" data-track="call">(847) 306-3637</a></div>
+<section class="call-band">
+  <div class="wrap">
+    <div><h2>Have a load this week?</h2><p>Send the lane. A firm rate comes back the same business day.</p></div>
+    <div class="cb-act"><a class="btn btn-white" href="index.html#contact" data-track="quote">Get a quote →</a><a class="big" href="tel:+18473063637" data-track="call">(847) 306-3637</a></div>
   </div>
 </section>
 
-<!--FOOTER-->
 </main>
+
 <footer class="footer">
-  <div class="container">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <img width="400" height="86" src="assets/img/logo-nexus-white.png?v=3c0eeef6" alt="Nexus Freight Management">
+  <div class="wrap">
+    <div class="f-top">
+      <div class="f-brand">
+        <img width="400" height="86" loading="lazy" src="assets/img/logo-nexus-white.png?v=3c0eeef6" alt="Nexus Freight Management">
         <p>Nexus Freight Management Inc is a licensed property broker (MC-886623, USDOT 2550962). Nexus arranges transportation with authorized motor carriers and does not operate trucks.</p>
       </div>
-      <div class="footer-cols">
-        <div class="footer-col"><span class="h">Services</span><a href="full-truckload.html">Full truckload</a><a href="refrigerated.html">Refrigerated</a><a href="flatbed.html">Flatbed & over-dimensional</a><a href="ltl.html">LTL & partials</a><a href="warehousing.html">Warehousing</a><a href="index.html#contact">Request a quote</a></div>
-        <div class="footer-col"><span class="h">Company</span><a href="about.html">About</a><a href="index.html#team">Team</a><a href="index.html#vetting">Carrier vetting</a><a href="blog.html">Blog</a><a href="privacy.html">Privacy policy</a><a href="https://safer.fmcsa.dot.gov/query.asp?searchtype=ANY&amp;query_type=queryCarrierSnapshot&amp;query_param=USDOT&amp;query_string=2550962" target="_blank" rel="noopener">FMCSA record</a></div>
-        <div class="footer-col"><span class="h">Carriers</span><a href="carriers.html">Haul for Nexus</a><a href="https://highway.com/go/nexus-freight-management" target="_blank" rel="noopener">Start onboarding ↗</a></div>
-        <div class="footer-col"><span class="h">Contact</span><a href="tel:+18473063637" data-track="call">(847) 306-3637</a><a href="mailto:sales@nexusfreight.com" data-track="email">sales@nexusfreight.com</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Nexus+Freight+Management+Inc+768+N+Industrial+Dr+Elmhurst+IL" target="_blank" rel="noopener">768 N Industrial Dr<br>Elmhurst, IL 60126</a><span class="f-hours">Mon–Fri 8am–5pm CT</span></div>
+      <div class="f-cols">
+        <div class="f-col"><span class="h">Services</span><a href="full-truckload.html">Full truckload</a><a href="refrigerated.html">Refrigerated</a><a href="flatbed.html">Flatbed &amp; over-dimensional</a><a href="ltl.html">LTL &amp; partials</a><a href="warehousing.html">Warehousing</a></div>
+        <div class="f-col"><span class="h">Company</span><a href="about.html">About</a><a href="index.html#team">Team</a><a href="index.html#vetting">Carrier vetting</a><a href="blog.html">Blog</a><a href="privacy.html">Privacy policy</a></div>
+        <div class="f-col"><span class="h">Carriers</span><a href="carriers.html">Haul for Nexus</a><a href="https://highway.com/go/nexus-freight-management" target="_blank" rel="noopener">Start onboarding ↗</a><a href="https://safer.fmcsa.dot.gov/query.asp?searchtype=ANY&amp;query_type=queryCarrierSnapshot&amp;query_param=USDOT&amp;query_string=2550962" target="_blank" rel="noopener">FMCSA record ↗</a></div>
+        <div class="f-col"><span class="h">Contact</span><a href="tel:+18473063637" data-track="call">(847) 306-3637</a><a href="mailto:sales@nexusfreight.com" data-track="email">sales@nexusfreight.com</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Nexus+Freight+Management+Inc+768+N+Industrial+Dr+Elmhurst+IL" target="_blank" rel="noopener">768 N Industrial Dr<br>Elmhurst, IL 60126</a></div>
       </div>
     </div>
-    <div class="footer-bottom">
-      <span>© 2026 Nexus Freight Management Inc · <a class="lnk" href="https://www.google.com/maps/search/?api=1&amp;query=Nexus+Freight+Management+Inc+768+N+Industrial+Dr+Elmhurst+IL" target="_blank" rel="noopener">768 N Industrial Dr, Elmhurst, IL 60126</a></span>
-      <span><a class="lnk" href="mailto:sales@nexusfreight.com" data-track="email">sales@nexusfreight.com</a> · <a class="lnk" href="tel:+18473063637" data-track="call">(847) 306-3637</a> · <a class="lnk" href="privacy.html">Privacy</a></span>
-    </div>
+    <div class="f-bottom"><span>© 2026 Nexus Freight Management Inc</span><span>Mon–Fri 8am–5pm CT · <a href="privacy.html">Privacy</a></span></div>
   </div>
 </footer>
-<!--/FOOTER-->
 
-<!--SCRIPTS-->
 <div class="mbar" id="mbar"><a class="call" href="tel:+18473063637" data-track="call"><b>📞 (847) 306-3637</b><small>Call now</small></a><a class="quote" href="index.html#contact" data-track="quote">Get a quote →</a></div>
+
+
+<script>
+  /* Trucks in service lists draw in when they scroll into view */
+  (function () {
+    var rows = document.querySelectorAll('.svc, .draw');
+    if (!document.documentElement.classList.contains('anim') || !('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: .35 });
+    [].forEach.call(rows, function (r, i) { r.style.setProperty('--d', (i % 5) * 0.12 + 's'); io.observe(r); });
+  })();
+  /* Office clock in the top strip: open / closed by Chicago time, Mon–Fri 8am–5pm */
+  (function () {
+    var el = document.getElementById('open'); if (!el || !window.Intl) return;
+    try {
+      var p = {}; new Intl.DateTimeFormat('en-US', { timeZone: 'America/Chicago', weekday: 'short', hour: 'numeric', minute: '2-digit', hour12: true })
+        .formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
+      var h24 = Number(new Intl.DateTimeFormat('en-US', { timeZone: 'America/Chicago', hour: 'numeric', hourCycle: 'h23' }).format(new Date()));
+      var wd = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'].indexOf(p.weekday) >= 0, open = wd && h24 >= 8 && h24 < 17;
+      var time = p.hour + ':' + p.minute + ' ' + p.dayPeriod;
+      el.classList.toggle('is-open', open);
+      el.lastChild.textContent = open ? 'Open now · ' + time + ' in Elmhurst' : 'Closed now · ' + time + ' in Elmhurst · opens 8am CT' + (wd && h24 < 8 ? '' : (p.weekday === 'Fri' || !wd ? ' Monday' : ' tomorrow'));
+    } catch (e) {}
+  })();
+</script>
 <script src="assets/site.js?v=fe7e9eb2" defer></script>
-<!--/SCRIPTS-->
 </body>
 </html>
