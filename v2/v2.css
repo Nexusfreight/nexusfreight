@@ -106,7 +106,7 @@ html.menu-open { overflow: hidden; }
 .stage .proof a { color: #AEB5BD; }
 .stage .proof a b { color: #FFFFFF; }
 .stage .proof a:hover, .stage .proof a:hover b { color: #FF8A5C; }
-.stage .qbar { color: var(--ink); border-color: transparent; box-shadow: 0 20px 50px rgba(0,0,0,.35); }
+
 .stage .q-note { color: #AEB5BD; }
 .stage .q-note .tel { color: #FFFFFF; border-color: rgba(255,255,255,.35); }
 .stage .q-note .ph { background: #3A3216; outline-color: #8C7322; color: #F4E6B8; }
@@ -496,3 +496,33 @@ html.anim .map .route { stroke-dasharray: 1; stroke-dashoffset: 1; animation: dr
 }
 
 .st-quote .pill i { background: #FFFFFF; outline: 1.5px solid var(--mute); outline-offset: -1.5px; }
+
+/* Hero: what Nexus is, in one line, then the quote card with the four modes */
+.kind { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 0; margin-bottom: 26px; font-size: 16.5px; color: #C3C9D0; }
+.kind b { color: #FFFFFF; font-weight: 650; border: 1px solid rgba(255,255,255,.4); border-radius: 999px; padding: 4px 12px 5px; margin-right: 10px; background: rgba(11,14,17,.35); }
+.kind .m { display: none; }
+.kind .sep::before { content: ""; display: inline-block; width: 4px; height: 4px; border-radius: 50%; background: #79818A; margin: 0 14px; vertical-align: middle; }
+.qcard { margin-top: 44px; background: var(--paper); color: var(--ink); border-radius: 10px; box-shadow: 0 20px 50px rgba(0,0,0,.35); overflow: hidden; }
+.q-modes { display: flex; align-items: flex-end; gap: 4px; padding: 6px 12px 0; border-bottom: 1px solid var(--line); }
+.q-modes button { font: 600 15.5px/1 var(--f); padding: 14px 14px 13px; border: 0; border-bottom: 2px solid transparent; margin-bottom: -1px; background: none; color: var(--mute); cursor: pointer; white-space: nowrap; }
+.q-modes button:hover { color: var(--ink); }
+.q-modes button.on { color: var(--ink); border-bottom-color: var(--orange); }
+.q-carrier { margin-left: auto; align-self: center; padding: 0 8px; font-size: 14.5px; color: var(--ink-2); text-decoration: none; white-space: nowrap; }
+.q-carrier:hover { color: var(--orange); }
+.qcard .qbar { margin-top: 0; grid-template-columns: repeat(3, minmax(0, 1fr)) auto; border: 0; border-radius: 0; box-shadow: none; background: none; }
+.qcard .qbar .field:nth-of-type(3) { border-right: 0; }
+@media (max-width: 760px) {
+  .kind { font-size: 15px; margin-bottom: 18px; }
+  .kind .sep, .kind .d { display: none; }
+  .kind .m { display: inline; }
+  .kind b { margin: 0 8px 6px 0; }
+  .qcard { margin-top: 28px; }
+  .q-modes { padding: 2px 6px 0; overflow-x: auto; scrollbar-width: none; }
+  .q-modes button { padding: 13px 10px 12px; font-size: 14.5px; }
+  .q-carrier { display: none; }
+  .qcard .qbar { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .qcard .qbar .field { border-bottom: 1px solid var(--line); }
+  .qcard .qbar .field:nth-of-type(2) { border-right: 0; }
+  .qcard .qbar .field:nth-of-type(3) { grid-column: 1 / -1; }
+  .qcard .qbar .btn { grid-column: 1 / -1; height: 52px; margin: 10px; }
+}

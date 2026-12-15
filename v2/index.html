@@ -24,7 +24,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": ["Organization", "LocalBusiness"], "@id": "https://nexusfreight.com/#org", "name": "Nexus Freight Management Inc", "url": "https://nexusfreight.com/", "logo": "https://nexusfreight.com/assets/img/logo-nexus-dark.png", "image": "https://nexusfreight.com/assets/img/og-image.jpg", "description": "Licensed freight broker in Elmhurst, Illinois. Full truckload, refrigerated, flatbed and LTL freight on vetted carriers.", "telephone": "+1-847-306-3637", "email": "sales@nexusfreight.com", "foundingDate": "2014", "address": {"@type": "PostalAddress", "streetAddress": "768 N Industrial Dr", "addressLocality": "Elmhurst", "addressRegion": "IL", "postalCode": "60126", "addressCountry": "US"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.9225, "longitude": -87.9473}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "17:00"}], "areaServed": {"@type": "Country", "name": "United States"}, "identifier": [{"@type": "PropertyValue", "propertyID": "USDOT", "value": "2550962"}, {"@type": "PropertyValue", "propertyID": "MC", "value": "MC-886623"}]}, {"@type": "WebSite", "@id": "https://nexusfreight.com/#site", "url": "https://nexusfreight.com/", "name": "Nexus Freight Management", "publisher": {"@id": "https://nexusfreight.com/#org"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How fast do I get a rate?", "acceptedAnswer": {"@type": "Answer", "text": "Usually within [30 min] on business days, and always the same business day. Send the lane, dates, equipment and weight, or call."}}, {"@type": "Question", "name": "Do you own trucks?", "acceptedAnswer": {"@type": "Answer", "text": "No. Nexus is a licensed property broker (MC-886623). We arrange your freight with authorized motor carriers that we vet and name before pickup."}}, {"@type": "Question", "name": "How do you vet carriers?", "acceptedAnswer": {"@type": "Answer", "text": "Every carrier clears the same checks before a load: live FMCSA authority, insurance verified with the insurer, identity screening through Highway, safety history, and a no-re-brokering clause on the rate confirmation. See the process →"}}, {"@type": "Question", "name": "What equipment do you cover?", "acceptedAnswer": {"@type": "Answer", "text": "Dry van truckload, refrigerated, flatbed and oversize, and LTL and partials."}}, {"@type": "Question", "name": "Where do you ship?", "acceptedAnswer": {"@type": "Answer", "text": "Most loads start in Chicagoland and run across the Midwest, with long-haul lanes across the US [confirm main lanes]."}}, {"@type": "Question", "name": "How do I track my shipment?", "acceptedAnswer": {"@type": "Answer", "text": "Your contact sends pickup confirmation and ETA updates, and calls you if anything slips. Carriers run [ELD or app] tracking from pickup."}}, {"@type": "Question", "name": "What if freight is late or damaged?", "acceptedAnswer": {"@type": "Answer", "text": "[Confirm with Nexus: how claims are filed and handled, and typical timelines.]"}}, {"@type": "Question", "name": "What do you need to quote a load?", "acceptedAnswer": {"@type": "Answer", "text": "Pickup and delivery ZIP codes, dates, equipment, commodity, pallet count or dimensions, weight, and any appointments or accessorials."}}]}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&amp;display=swap">
-<link rel="stylesheet" href="v2.css?v=8ae1fef0">
+<link rel="stylesheet" href="v2.css?v=534de112">
 <script>
   (function () {
     var q = location.search, d = document.documentElement;
@@ -108,10 +108,11 @@
   </div>
   <button class="vid-toggle" type="button" aria-pressed="false" aria-label="Pause background video"><svg class="i-pause" viewBox="0 0 12 12" fill="currentColor"><rect x="2" y="1" width="3" height="10" rx="1"/><rect x="7" y="1" width="3" height="10" rx="1"/></svg><svg class="i-play" viewBox="0 0 12 12" fill="currentColor"><path d="M3 1.5v9l7.5-4.5z"/></svg></button>
   <div class="wrap stage-inner">
+    <p class="kind"><span><b>Freight broker</b><span class="d">for shippers in Chicagoland and the Midwest</span><span class="m">for Chicagoland shippers</span></span><span class="sep">Elmhurst, IL, since 2014</span></p>
     <div class="hero-top">
       <h1>Your freight is on a vetted truck. Your broker is on the phone.</h1>
       <div class="hero-side">
-        <p class="lede">Nexus books truckload, reefer, flatbed and LTL for manufacturers and distributors across the Midwest. We name the carrier before pickup, and one person stays on your load from quote to signed POD.</p>
+        <p class="lede">You send the load. We put it on a carrier we have checked and named, and one person tracks it from pickup to the signed POD. Nexus does not own trucks: we find the right one for each load.</p>
         <div class="proof">
           <a href="https://safer.fmcsa.dot.gov/query.asp?searchtype=ANY&amp;query_type=queryCarrierSnapshot&amp;query_param=USDOT&amp;query_string=2550962" target="_blank" rel="noopener"><b>MC-886623</b> licensed broker, check it on FMCSA <span class="arr">↗</span></a>
           <a href="https://www.google.com/maps/search/?api=1&amp;query=Nexus+Freight+Management+Inc+768+N+Industrial+Dr+Elmhurst+IL" target="_blank" rel="noopener"><b>5.0 ★</b> on Google from 44 reviews <span class="arr">↗</span></a>
@@ -119,12 +120,20 @@
       </div>
     </div>
 
-    <form class="qbar quote-card" action="#contact">
-      <span class="q-l">Get a rate</span>
-      <div class="field"><label>Pickup ZIP</label><div class="input">60126</div></div>
-      <div class="field"><label>Delivery ZIP</label><div class="input muted">e.g. 43215</div></div>
-      <div class="field eqf"><label>Equipment</label><div class="input js-eq">Dry van 53′ <span class="caret">▾</span></div></div>
-      <a class="btn btn-primary" href="#contact" data-track="quote">Get my rate →</a>
+    <form class="qcard quote-card" action="#contact">
+      <div class="q-modes" role="group" aria-label="What are you shipping?">
+        <button type="button" class="on" aria-pressed="true" data-eq="dryvan">Truckload</button>
+        <button type="button" aria-pressed="false" data-eq="reefer">Reefer</button>
+        <button type="button" aria-pressed="false" data-eq="flatbed">Flatbed</button>
+        <button type="button" aria-pressed="false" data-eq="ltl">LTL &amp; partials</button>
+        <a class="q-carrier" href="../carriers.html">Carrier? Haul for Nexus →</a>
+      </div>
+      <div class="qbar">
+        <div class="field"><label>Pickup ZIP</label><div class="input">60126</div></div>
+        <div class="field"><label>Delivery ZIP</label><div class="input muted">e.g. 43215</div></div>
+        <div class="field"><label>Pickup date</label><div class="input muted">MM / DD</div></div>
+        <a class="btn btn-primary" href="#contact" data-track="quote">Get my rate →</a>
+      </div>
     </form>
     <p class="q-note"><span>A firm rate back within <span class="ph">[30 min]</span> on business days.</span><span>Rather talk? <a class="tel" href="tel:+18473063637" data-track="call">(847) 306-3637</a></span></p>
   </div>
@@ -462,6 +471,13 @@
 </footer>
 
 <div class="mbar" id="mbar"><a class="call" href="tel:+18473063637" data-track="call"><b>📞 (847) 306-3637</b><small>Call now</small></a><a class="quote" href="#contact" data-track="quote">Get a quote →</a></div>
+<script>
+document.querySelectorAll('.q-modes button').forEach(function (b, _, all) {
+  b.addEventListener('click', function () {
+    all.forEach(function (x) { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+  });
+});
+</script>
 <script src="../assets/site.js?v=fe7e9eb2" defer></script>
 <script>
   /* Lanes: hover, focus or tap a city in the list to light its route on the map */
