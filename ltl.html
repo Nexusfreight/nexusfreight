@@ -20,7 +20,7 @@
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=4abcfe99">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&amp;display=swap">
-<link rel="stylesheet" href="assets/site.css?v=38f2278b">
+<link rel="stylesheet" href="assets/site.css?v=13df6052">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": ["Organization", "LocalBusiness"], "@id": "https://nexusfreight.com/#org", "name": "Nexus Freight Management Inc", "url": "https://nexusfreight.com/", "logo": "https://nexusfreight.com/assets/img/logo-nexus-dark.png", "image": "https://nexusfreight.com/assets/img/og-image.jpg", "description": "Licensed freight broker in Elmhurst, Illinois. Full truckload, refrigerated, flatbed and LTL freight on vetted carriers.", "telephone": "+1-847-306-3637", "email": "sales@nexusfreight.com", "foundingDate": "2014", "address": {"@type": "PostalAddress", "streetAddress": "768 N Industrial Dr", "addressLocality": "Elmhurst", "addressRegion": "IL", "postalCode": "60126", "addressCountry": "US"}, "geo": {"@type": "GeoCoordinates", "latitude": 41.9225, "longitude": -87.9473}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "17:00"}], "areaServed": {"@type": "Country", "name": "United States"}, "identifier": [{"@type": "PropertyValue", "propertyID": "USDOT", "value": "2550962"}, {"@type": "PropertyValue", "propertyID": "MC", "value": "MC-886623"}]}, {"@type": "Service", "name": "LTL & partials freight brokerage", "serviceType": "LTL & partials", "provider": {"@id": "https://nexusfreight.com/#org"}, "areaServed": {"@type": "Country", "name": "United States"}, "url": "https://nexusfreight.com/ltl", "description": "Volume LTL and partial truckload out of Chicagoland: pay for the space you use, liftgate and temp-controlled options, one contact per shipment."}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://nexusfreight.com/"}, {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://nexusfreight.com/#services"}, {"@type": "ListItem", "position": 3, "name": "LTL & partials", "item": "https://nexusfreight.com/ltl"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "LTL or partial: which one is cheaper?", "acceptedAnswer": {"@type": "Answer", "text": "Under about 6 pallets, LTL is usually cheaper. From about 8 pallets, a partial often costs about the same and skips terminal handling, so there is less risk of damage."}}, {"@type": "Question", "name": "Do I need a freight class?", "acceptedAnswer": {"@type": "Answer", "text": "For standard LTL, yes: the class (NMFC) sets the rate. Volume LTL and partials are priced mainly on space and weight, so the class matters less."}}, {"@type": "Question", "name": "Can you add a liftgate or inside delivery?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Tell us when you request the rate, so it is on the quote instead of an extra charge later."}}, {"@type": "Question", "name": "How is LTL priced?", "acceptedAnswer": {"@type": "Answer", "text": "On weight, freight class, distance and any accessorials. Accurate dimensions and weight keep the invoice the same as the quote."}}]}]}</script>
 <script>
   /* ?figma = html.to.figma capture: no motion, nothing sticky. Motion also off for prefers-reduced-motion */
@@ -58,15 +58,15 @@
           <a class="all" href="index.html#services">All services →</a>
         </div></div>
       </div>
-      <a href="index.html#vetting">Carrier vetting</a>
-      <a href="index.html#lanes">Lanes</a>
+      <a href="carrier-vetting.html">Carrier vetting</a>
+      <a href="freight-lanes.html">Lanes</a>
       <a href="about.html">About</a>
       <a href="carriers.html">Carriers</a>
-      <a href="index.html#contact">Contact</a>
+      <a href="contact.html">Contact</a>
     </nav>
     <div class="actions">
       <a class="phone" href="tel:+18473063637" data-track="call">(847) 306-3637</a>
-      <a class="btn btn-primary btn-sm" href="index.html#contact" data-track="quote">Get a quote</a>
+      <a class="btn btn-primary btn-sm" href="contact.html" data-track="quote">Get a quote</a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Open menu"><span></span><span></span><span></span></button>
     </div>
   </div>
@@ -80,14 +80,14 @@
       <a href="ltl.html">LTL &amp; partials</a>
       <a href="warehousing.html">Warehousing</a>
     </div>
-    <a href="index.html#vetting">Carrier vetting</a>
-    <a href="index.html#lanes">Lanes</a>
+    <a href="carrier-vetting.html">Carrier vetting</a>
+    <a href="freight-lanes.html">Lanes</a>
     <a href="about.html">About</a>
     <a href="carriers.html">Carriers</a>
-    <a href="index.html#contact">Contact</a>
+    <a href="contact.html">Contact</a>
     <div class="m-foot">
       <a class="m-phone" href="tel:+18473063637" data-track="call">(847) 306-3637</a>
-      <a class="btn btn-primary btn-block" href="index.html#contact" data-track="quote">Get a quote →</a>
+      <a class="btn btn-primary btn-block" href="contact.html" data-track="quote">Get a quote →</a>
       <span class="m-meta">Mon–Fri 8am–5pm CT</span><span class="m-meta">MC-886623 · USDOT 2550962</span>
     </div>
   </div>
@@ -104,7 +104,7 @@
         <p class="kind"><span><b>LTL</b>volume LTL · partial truckload</span></p>
         <h1>LTL and partials. Pay for the space you use.</h1>
         <p class="lede">When a full trailer is more truck than the order needs. Standard and volume LTL for smaller shipments, and partial truckloads that share a truck without going through a terminal.</p>
-        <div class="ph-actions"><a class="btn btn-primary" href="index.html?eq=ltl#contact" data-track="quote">Get an LTL rate →</a><span>or call <a class="tel" href="tel:+18473063637" data-track="call">(847) 306-3637</a></span></div>
+        <div class="ph-actions"><a class="btn btn-primary" href="contact.html?eq=ltl" data-track="quote">Get an LTL rate →</a><span>or call <a class="tel" href="tel:+18473063637" data-track="call">(847) 306-3637</a></span></div>
       </div>
       <div class="ph-side"><div class="ph-truck draw"><svg class="truck t-ltl" viewBox="0 0 240 84" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path class="road" d="M0 70.5 H240"/><g class="rig"><path class="ln" pathLength="1" d="M8 58 V16 H160 V58"/><rect class="fl acc-f" x="14" y="36" width="22" height="22" rx="1"/><rect class="fl" x="39" y="42" width="22" height="16" rx="1"/><rect class="fl acc-f" x="64" y="46" width="18" height="12" rx="1"/><path class="ln" pathLength="1" d="M8 58 H232"/><path class="ln" pathLength="1" d="M166 58 V28 Q166 25 169 25 H196 L210 42 H226 Q230 42 230 46 V58 H166"/><path class="ln" pathLength="1" d="M186 30 H195 L204 41 H186 Z"/><path class="ln" pathLength="1" d="M171 25 V14"/><circle class="fl" cx="28" cy="64" r="5.5"/><circle class="fl" cx="44" cy="64" r="5.5"/><circle class="fl" cx="176" cy="64" r="5.5"/><circle class="fl" cx="190" cy="64" r="5.5"/><circle class="fl" cx="220" cy="64" r="5.5"/></g></svg></div></div>
     </div>
@@ -129,7 +129,7 @@
   <div class="wrap">
     <div class="head"><h2>Four steps, one person on it</h2><p>The person who quotes the load is the person who calls you when it delivers.</p></div>
     <div class="tl"><div class="tl-i"><h3>Send the shipment</h3><p>Pallet count, dimensions, weight, freight class if you know it.</p></div><div class="tl-i"><h3>Best way to move it</h3><p>We compare LTL, volume LTL and partial and tell you which is cheaper and safer.</p></div><div class="tl-i"><h3>Pickup and tracking</h3><p>Pickup confirmed and tracked through delivery.</p></div><div class="tl-i"><h3>POD and invoice</h3><p>Signed POD and one invoice, accessorials itemized.</p></div></div>
-    <div class="callout"><a class="btn btn-primary" href="index.html?eq=ltl#contact" data-track="quote">Get an LTL rate →</a><span>or call <a class="tel" href="tel:+18473063637" data-track="call">(847) 306-3637</a></span></div>
+    <div class="callout"><a class="btn btn-primary" href="contact.html?eq=ltl" data-track="quote">Get an LTL rate →</a><span>or call <a class="tel" href="tel:+18473063637" data-track="call">(847) 306-3637</a></span></div>
   </div>
 </section>
 
@@ -138,7 +138,7 @@
     <div>
       <h2>Every load on a carrier we can name</h2>
       <p class="lede">The same checks run on every carrier, every time, before a truck touches your freight.</p>
-      <a class="more" href="index.html#vetting">See the full vetting process →</a>
+      <a class="more" href="carrier-vetting.html">See the full vetting process →</a>
     </div>
     <div class="checks"><div class="check no-m"><span class="tick" aria-hidden="true">✓</span><div><h3>Live authority check</h3><p>Operating authority confirmed in FMCSA on the day of booking.</p></div></div><div class="check no-m"><span class="tick" aria-hidden="true">✓</span><div><h3>Insurance verified with the insurer</h3><p>Certificates confirmed at the source, Nexus as certificate holder.</p></div></div><div class="check no-m"><span class="tick" aria-hidden="true">✓</span><div><h3>Identity before booking</h3><p>Identity and fraud screening through Highway.</p></div></div><div class="check no-m"><span class="tick" aria-hidden="true">✓</span><div><h3>Safety record and no re-brokering</h3><p>Safety history reviewed; no re-brokering, in writing on the rate con.</p></div></div><div class="check no-m"><span class="tick" aria-hidden="true">✓</span><div><h3>Tracked to the dock</h3><p>Tracked from pickup to delivery, with a call if anything slips.</p></div></div></div>
   </div>
@@ -171,7 +171,7 @@
 <section class="call-band">
   <div class="wrap">
     <div><h2>Have an LTL shipment this week?</h2><p>Send the lane. A firm rate comes back the same business day.</p></div>
-    <div class="cb-act"><a class="btn btn-white" href="index.html?eq=ltl#contact" data-track="quote">Get an LTL rate →</a><a class="big" href="tel:+18473063637" data-track="call">(847) 306-3637</a></div>
+    <div class="cb-act"><a class="btn btn-white" href="contact.html?eq=ltl" data-track="quote">Get an LTL rate →</a><a class="big" href="tel:+18473063637" data-track="call">(847) 306-3637</a></div>
   </div>
 </section>
 
@@ -186,7 +186,7 @@
       </div>
       <div class="f-cols">
         <div class="f-col"><span class="h">Services</span><a href="full-truckload.html">Full truckload</a><a href="refrigerated.html">Refrigerated</a><a href="flatbed.html">Flatbed &amp; over-dimensional</a><a href="ltl.html">LTL &amp; partials</a><a href="warehousing.html">Warehousing</a></div>
-        <div class="f-col"><span class="h">Company</span><a href="about.html">About</a><a href="index.html#team">Team</a><a href="index.html#vetting">Carrier vetting</a><a href="blog.html">Blog</a><a href="privacy.html">Privacy policy</a></div>
+        <div class="f-col"><span class="h">Company</span><a href="about.html">About</a><a href="index.html#team">Team</a><a href="carrier-vetting.html">Carrier vetting</a><a href="blog.html">Blog</a><a href="privacy.html">Privacy policy</a></div>
         <div class="f-col"><span class="h">Carriers</span><a href="carriers.html">Haul for Nexus</a><a href="https://highway.com/go/nexus-freight-management" target="_blank" rel="noopener">Start onboarding ↗</a><a href="https://safer.fmcsa.dot.gov/query.asp?searchtype=ANY&amp;query_type=queryCarrierSnapshot&amp;query_param=USDOT&amp;query_string=2550962" target="_blank" rel="noopener">FMCSA record ↗</a></div>
         <div class="f-col"><span class="h">Contact</span><a href="tel:+18473063637" data-track="call">(847) 306-3637</a><a href="mailto:sales@nexusfreight.com" data-track="email">sales@nexusfreight.com</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Nexus+Freight+Management+Inc+768+N+Industrial+Dr+Elmhurst+IL" target="_blank" rel="noopener">768 N Industrial Dr<br>Elmhurst, IL 60126</a></div>
       </div>
@@ -195,7 +195,7 @@
   </div>
 </footer>
 
-<div class="mbar" id="mbar"><a class="call" href="tel:+18473063637" data-track="call"><b>📞 (847) 306-3637</b><small>Call now</small></a><a class="quote" href="index.html#contact" data-track="quote">Get a quote →</a></div>
+<div class="mbar" id="mbar"><a class="call" href="tel:+18473063637" data-track="call"><b>📞 (847) 306-3637</b><small>Call now</small></a><a class="quote" href="contact.html" data-track="quote">Get a quote →</a></div>
 
 
 <script>
