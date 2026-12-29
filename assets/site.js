@@ -34,7 +34,7 @@
     b.parentNode.addEventListener('mouseleave', function () { b.setAttribute('aria-expanded', 'false'); b.parentNode.classList.remove('is-open'); });
   });
   if (figma) $$('details.faq-item').forEach(function (x) { x.open = true; });
-  var EQ = { dryvan: 'Dry van 53′', reefer: 'Reefer 53′', flatbed: 'Flatbed / step deck', ltl: 'LTL / partial', warehousing: 'Warehousing' };
+  var EQ = { dryvan: 'Dry van 53′', reefer: 'Reefer 53′', flatbed: 'Flatbed / step deck', ltl: 'LTL' };
   var m = location.search.match(/eq=([a-z]+)/);
   if (m && EQ[m[1]]) $$('.js-eq').forEach(function (el) { el.firstChild.nodeValue = EQ[m[1]] + ' '; });
   $$('.slider').forEach(function (s) {
